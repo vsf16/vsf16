@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/cozy-cat.svg" width="100%" alt="A cozy coding cat welcomes you to vsf16's GitHub profile" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cozy-cat.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cozy-cat-light.svg">
+  <img src="./assets/cozy-cat.svg" width="100%" alt="An animated cozy coding cat welcomes you to vsf16's GitHub profile" />
+</picture>
 
 <br />
 
