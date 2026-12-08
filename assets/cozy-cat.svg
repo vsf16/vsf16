@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">vsf16 — cozy coding club</title><desc id="desc">A cream-colored cat with a lavender laptop beside a developer welcome message.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211c30"/><stop offset="1" stop-color="#343047"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c6a9ed" opacity=".13"/></pattern></defs>
+<rect x="1" y="1" width="958" height="298" rx="26" fill="url(#bg)" stroke="#837197"/><rect x="2" y="2" width="956" height="296" rx="25" fill="url(#dots)"/>
+<g font-family="ui-monospace,Consolas,monospace"><text x="54" y="59" font-size="15" fill="#e2bbd4" letter-spacing="3">✦  COZY CODING CLUB</text><text x="51" y="121" font-size="52" font-weight="bold" fill="#f5ecff">hey, i'm vsf16.</text><text x="55" y="160" font-size="21" fill="#d2c2e9">Building things with AI &amp; a little curiosity.</text><text x="55" y="191" font-size="18" fill="#b9b1c9">Automation · Software · Intelligent systems</text><rect x="54" y="221" width="303" height="38" rx="19" fill="#453954" stroke="#76648d"/><circle cx="73" cy="240" r="5" fill="#a8d7be"/><text x="89" y="245" font-size="15" fill="#e7d8f8">eat. sleep. code. repeat.</text></g>
+<circle cx="759" cy="139" r="111" fill="#c6a9ed" opacity=".10"/>
+<g stroke="#c6a9ed" stroke-width="2.4" stroke-linecap="round"><path d="M624 58v16m-8-8h16M879 95v20m-10-10h20M855 41v12m-6-6h12M646 185v12m-6-6h12" opacity=".9"/></g><g fill="#f3c7d7"><circle cx="687" cy="38" r="3"/><circle cx="895" cy="175" r="3"/><circle cx="607" cy="140" r="2"/></g>
+<path d="M819 205Q874 193 860 157Q856 144 843 152Q838 157 843 165Q852 184 815 183" fill="none" stroke="#d8b7a9" stroke-width="16" stroke-linecap="round"/>
+<ellipse cx="757" cy="185" rx="65" ry="55" fill="#e6cdbc" stroke="#b48e86" stroke-width="2"/>
+<path d="M700 116L696 54Q696 43 705 49L739 76Q758 71 776 76L810 48Q820 43 819 56L815 117" fill="#efd8c6" stroke="#b48e86" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M705 58L710 91L728 78Z M810 58L805 91L787 78Z" fill="#e7a5b1"/>
+<ellipse cx="758" cy="117" rx="66" ry="49" fill="#efd8c6"/>
+<path d="M747 78l6 12m6-13v13m12-11l-5 12" stroke="#d1ad9e" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="735" cy="115" rx="6" ry="9" fill="#352939"/><ellipse cx="782" cy="115" rx="6" ry="9" fill="#352939"/><circle cx="737" cy="112" r="2" fill="#fff"/><circle cx="784" cy="112" r="2" fill="#fff"/>
+<ellipse cx="720" cy="132" rx="12" ry="6" fill="#eeb0b9"/><ellipse cx="796" cy="132" rx="12" ry="6" fill="#eeb0b9"/><path d="M751 129Q758 125 765 129L758 135Z" fill="#b6788d"/><path d="M758 135Q751 145 744 137M758 135Q765 145 772 137" fill="none" stroke="#805e6b" stroke-width="2" stroke-linecap="round"/>
+<g stroke="#ad8e87" stroke-width="1.5" stroke-linecap="round"><path d="M704 127l-19-4m19 11l-19 4m127-11l19-4m-19 11l19 4"/></g>
+<rect x="681" y="166" width="154" height="83" rx="9" fill="#73618e" stroke="#c6a9ed" stroke-width="2"/><rect x="688" y="173" width="140" height="68" rx="5" fill="#282137"/><g stroke="#c6a9ed" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M742 194l-12 12 12 12m32-24l12 12-12 12m-10-30l-12 35"/></g><ellipse cx="696" cy="239" rx="14" ry="8" fill="#efd8c6"/><ellipse cx="820" cy="239" rx="14" ry="8" fill="#efd8c6"/><rect x="670" y="249" width="176" height="7" rx="3.5" fill="#a08ab9"/>
+<text x="758" y="281" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#c9b4e5" text-anchor="middle" letter-spacing="2">powered by curiosity</text>
+</svg>
