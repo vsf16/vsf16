@@ -1,16 +1,54 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vsf16/vsf16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./assets/cozy-cat.svg" width="100%" alt="A cozy coding cat welcomes you to vsf16's GitHub profile" />
 
-Here are some ideas to get you started:
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**AI-assisted development · Automation · Software engineering**
+
+*Curious by nature. Building by choice. Learning every day.*
+
+</div>
+
+## 🐾 A little about me
+
+I enjoy building practical software, automating repetitive tasks, and exploring what AI can do when combined with thoughtful engineering.
+
+- ✦ Intelligent agents and automation
+- ✦ Python backends and modern web interfaces
+- ✦ Linux infrastructure, reliability and continuous learning
+
+## 🌙 My AI journey
+
+A snapshot of my ChatGPT / Codex profile statistics, recorded on **December 8, 2026**.
+
+| 🪻 Lifetime tokens | 🍑 Daily token record | 🌿 Longest task | 🌸 Longest streak |
+| :---: | :---: | :---: | :---: |
+| **6.8 billion** | **312.5 million** | **3 days, 20 hours** | **18 days** |
+
+<sub>Source: personal OpenAI profile screenshot. Manually recorded, rounded figures; not a live feed or a GitHub-verified achievement.</sub>
+
+## 🧶 My toolbox
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python · JavaScript · TypeScript |
+| Web | FastAPI · React |
+| Infrastructure | Linux · Git |
+| AI & automation | OpenAI Codex · AI agents · Workflow automation |
+
+## ☕ Things I care about
+
+Readable code, useful tools, responsible automation, security and systems that keep getting better.
+
+---
+
+<div align="center">
+
+**No bugs, just unexpected cat features.**
+
+ฅ^•ﻌ•^ฅ
+
+<sub>Made with curiosity, code and a little cat energy.</sub>
+
+</div>
