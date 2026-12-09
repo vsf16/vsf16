@@ -70,4 +70,8 @@ Readable code, useful tools, responsible automation, security and systems that k
 
 <sub>Made with curiosity, code and a little cat energy.</sub>
 
+<br />
+
+<img src="./assets/surprise-cat-ascii.svg" width="480" loading="lazy" alt="A surprise ASCII cat holding a heart" />
+
 </div>
