@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/cozy-cat-cycle-v5.svg" width="100%" alt="Cozy coding cat animated through light, full ASCII terminal, dark, and ASCII terminal modes" />
+<img src="./assets/cozy-cat-cycle-v6.svg" width="100%" alt="Cozy coding cat animated through light, full ASCII terminal, dark, and ASCII terminal modes" />
 
 <br />
 
