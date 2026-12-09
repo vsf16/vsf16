@@ -16,14 +16,15 @@
 @media(prefers-reduced-motion:reduce){.eyes,.paw-left,.paw-right,.tail,.code,.sparkles{animation:none!important}}
 
 
-/* ASCII terminal transition, original artwork preserved. */
-@keyframes ascii-phase{0%,30%,100%{opacity:0}43%,73%{opacity:1}87%{opacity:0}}
-@keyframes ascii-scan{0%,30%{transform:translateY(-20px);opacity:0}40%{opacity:.55}68%{opacity:.55}78%,100%{transform:translateY(245px);opacity:0}}
-@keyframes ascii-cursor{0%,100%{opacity:1}50%{opacity:.3}}
-.ascii-phase{animation:ascii-phase 10s ease-in-out infinite}
-.ascii-scan{animation:ascii-scan 10s linear infinite}
-.ascii-cursor{animation:ascii-cursor 1.8s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.ascii-phase{animation:none!important;opacity:0!important}.ascii-scan,.ascii-cursor{animation:none!important}}
+
+/* Full-width ASCII terminal transition; normal banner remains untouched. */
+@keyframes full-terminal-phase{0%,32%,100%{opacity:0}44%,74%{opacity:1}87%{opacity:0}}
+@keyframes full-terminal-scan{0%,32%{transform:translateY(-28px);opacity:0}40%{opacity:.42}72%{opacity:.42}83%,100%{transform:translateY(302px);opacity:0}}
+@keyframes full-terminal-cursor{0%,100%{opacity:1}50%{opacity:.35}}
+.full-terminal-phase{animation:full-terminal-phase 12s ease-in-out infinite}
+.full-terminal-scan{animation:full-terminal-scan 12s linear infinite}
+.full-terminal-cursor{animation:full-terminal-cursor 1.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.full-terminal-phase{animation:none!important;opacity:0!important}.full-terminal-scan,.full-terminal-cursor{animation:none!important}}
 </style><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#211c30"/><stop offset="1" stop-color="#343047"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c6a9ed" opacity=".13"/></pattern></defs>
 <rect x="1" y="1" width="958" height="298" rx="26" fill="url(#bg)" stroke="#837197"/><rect x="2" y="2" width="956" height="296" rx="25" fill="url(#dots)"/>
 <g font-family="ui-monospace,Consolas,monospace"><text x="54" y="59" font-size="15" fill="#e2bbd4" letter-spacing="3">✦  COZY CODING CLUB</text><text x="51" y="121" font-size="52" font-weight="bold" fill="#f5ecff">hey, i'm vsf16.</text><text x="55" y="160" font-size="21" fill="#d2c2e9">Building things with AI &amp; a little curiosity.</text><text x="55" y="191" font-size="18" fill="#b9b1c9">Automation · Software · Intelligent systems</text><rect x="54" y="221" width="303" height="38" rx="19" fill="#453954" stroke="#76648d"/><circle cx="73" cy="240" r="5" fill="#a8d7be"/><text x="89" y="245" font-size="15" fill="#e7d8f8">eat. sleep. code. repeat.</text></g>
@@ -42,85 +43,108 @@
 <text x="758" y="281" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#c9b4e5" text-anchor="middle" letter-spacing="2">powered by curiosity</text>
 
 
-<!-- ASCII view uses the original cat geometry, masked by actual monospace glyphs. -->
+
+<!-- Full-banner ASCII mode. All original content remains visible between transitions. -->
 <defs>
- <clipPath id="ascii-panel"><rect x="603" y="12" width="343" height="276" rx="18"/></clipPath>
- <mask id="ascii-glyph-mask" maskUnits="userSpaceOnUse" x="603" y="12" width="343" height="276">
-  <g fill="#fff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="7.4" font-weight="bold"><text x="608" y="29" textLength="330" lengthAdjust="spacingAndGlyphs">.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*</text>
-<text x="608" y="34.55" textLength="330" lengthAdjust="spacingAndGlyphs">1111111111111111111111111111111111111111111111111111111111111111111111111111111</text>
-<text x="608" y="40.1" textLength="330" lengthAdjust="spacingAndGlyphs">0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=</text>
-<text x="608" y="45.65" textLength="330" lengthAdjust="spacingAndGlyphs">@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@0</text>
-<text x="608" y="51.2" textLength="330" lengthAdjust="spacingAndGlyphs">%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+</text>
-<text x="608" y="56.75" textLength="330" lengthAdjust="spacingAndGlyphs">#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@</text>
-<text x="608" y="62.3" textLength="330" lengthAdjust="spacingAndGlyphs">*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;</text>
-<text x="608" y="67.85" textLength="330" lengthAdjust="spacingAndGlyphs">=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%</text>
-<text x="608" y="73.4" textLength="330" lengthAdjust="spacingAndGlyphs">+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:</text>
-<text x="608" y="78.94999999999999" textLength="330" lengthAdjust="spacingAndGlyphs">;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#</text>
-<text x="608" y="84.5" textLength="330" lengthAdjust="spacingAndGlyphs">:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.</text>
-<text x="608" y="90.05" textLength="330" lengthAdjust="spacingAndGlyphs">.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*</text>
-<text x="608" y="95.6" textLength="330" lengthAdjust="spacingAndGlyphs">1111111111111111111111111111111111111111111111111111111111111111111111111111111</text>
-<text x="608" y="101.14999999999999" textLength="330" lengthAdjust="spacingAndGlyphs">0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=</text>
-<text x="608" y="106.7" textLength="330" lengthAdjust="spacingAndGlyphs">@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@0</text>
-<text x="608" y="112.25" textLength="330" lengthAdjust="spacingAndGlyphs">%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+</text>
-<text x="608" y="117.8" textLength="330" lengthAdjust="spacingAndGlyphs">#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@</text>
-<text x="608" y="123.35" textLength="330" lengthAdjust="spacingAndGlyphs">*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;</text>
-<text x="608" y="128.89999999999998" textLength="330" lengthAdjust="spacingAndGlyphs">=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%</text>
-<text x="608" y="134.45" textLength="330" lengthAdjust="spacingAndGlyphs">+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:</text>
-<text x="608" y="140" textLength="330" lengthAdjust="spacingAndGlyphs">;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#</text>
-<text x="608" y="145.55" textLength="330" lengthAdjust="spacingAndGlyphs">:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.</text>
-<text x="608" y="151.1" textLength="330" lengthAdjust="spacingAndGlyphs">.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*</text>
-<text x="608" y="156.64999999999998" textLength="330" lengthAdjust="spacingAndGlyphs">1111111111111111111111111111111111111111111111111111111111111111111111111111111</text>
-<text x="608" y="162.2" textLength="330" lengthAdjust="spacingAndGlyphs">0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=</text>
-<text x="608" y="167.75" textLength="330" lengthAdjust="spacingAndGlyphs">@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@0</text>
-<text x="608" y="173.29999999999998" textLength="330" lengthAdjust="spacingAndGlyphs">%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+</text>
-<text x="608" y="178.85" textLength="330" lengthAdjust="spacingAndGlyphs">#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@</text>
-<text x="608" y="184.4" textLength="330" lengthAdjust="spacingAndGlyphs">*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;</text>
-<text x="608" y="189.95" textLength="330" lengthAdjust="spacingAndGlyphs">=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%</text>
-<text x="608" y="195.5" textLength="330" lengthAdjust="spacingAndGlyphs">+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:</text>
-<text x="608" y="201.04999999999998" textLength="330" lengthAdjust="spacingAndGlyphs">;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#</text>
-<text x="608" y="206.6" textLength="330" lengthAdjust="spacingAndGlyphs">:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.</text>
-<text x="608" y="212.15" textLength="330" lengthAdjust="spacingAndGlyphs">.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*1=0+@;%:#.*</text>
-<text x="608" y="217.7" textLength="330" lengthAdjust="spacingAndGlyphs">1111111111111111111111111111111111111111111111111111111111111111111111111111111</text>
-<text x="608" y="223.25" textLength="330" lengthAdjust="spacingAndGlyphs">0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=1*.#:%;@+0=</text>
-<text x="608" y="228.79999999999998" textLength="330" lengthAdjust="spacingAndGlyphs">@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@01.:;+=*#%@0</text>
-<text x="608" y="234.35" textLength="330" lengthAdjust="spacingAndGlyphs">%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+1#;0*:@=.%+</text>
-<text x="608" y="239.9" textLength="330" lengthAdjust="spacingAndGlyphs">#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@1:+*%0.;=#@</text>
-<text x="608" y="245.45" textLength="330" lengthAdjust="spacingAndGlyphs">*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;1%=:0#+.@*;</text>
-<text x="608" y="251" textLength="330" lengthAdjust="spacingAndGlyphs">=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%1;*@.+#0:=%</text>
-<text x="608" y="256.54999999999995" textLength="330" lengthAdjust="spacingAndGlyphs">+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:1@#=;.0%*+:</text>
-<text x="608" y="262.1" textLength="330" lengthAdjust="spacingAndGlyphs">;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#1+%.=@:*0;#</text>
-<text x="608" y="267.65" textLength="330" lengthAdjust="spacingAndGlyphs">:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.10@%#*=+;:.</text></g>
- </mask>
- <linearGradient id="ascii-beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a8e7c4" stop-opacity="0"/><stop offset="1" stop-color="#a8e7c4" stop-opacity=".24"/></linearGradient>
+ <clipPath id="full-terminal-clip"><rect x="1" y="1" width="958" height="298" rx="26"/></clipPath>
+ <mask id="full-terminal-glyphs" maskUnits="userSpaceOnUse" x="0" y="0" width="960" height="300"><g font-family="Menlo,Consolas,monospace" font-size="6.4" font-weight="bold" fill="#ffffff"><text x="10" y="8.0" textLength="940" lengthAdjust="spacingAndGlyphs">1*1.01=@.;=*%0#=;;%*#0*=@**:..%%.:+@:=:*;%0=+.0:0@.01;0*@;0##%@=@:*:.*:+#@#;*%#@0=.;0*01010@#:#@;@1+**:#*=00;*.%;%#=*;1#0@10*+*.;=:#;=*+0+*=%*:0%.+:;@#%:@=00#0+%+%#:+@=1;#:1;%00;:=*.=@:%+:.@%%%=%+.:+#;0:%=:*0:;*#=0=;.=*1==*;0;;*%%0%+*%@.1..#=%0</text>
+<text x="10" y="13.2" textLength="940" lengthAdjust="spacingAndGlyphs">=0+%#;@=#:0;***+:=0%0..:*.0.=%;%@.#%#;;#1.@#11;;*%::;01;*%=%%;:;%0*%.:0+*00%*;*+1+;1+.:0.=+=;#%0;0%1*1.:=;;#.:%0:=*++0###+;.1:0;=0.%%*=*=.1++*#*=:#0#:;;#=1=;1.;#%@0#0%11.=1*.@0#*#=:;%*.:=1%00+0;..=:1#;***:@+*;+@:@0%0;+%:+:.;:@%::#;#*1@.:1%0%#+#</text>
+<text x="10" y="18.4" textLength="940" lengthAdjust="spacingAndGlyphs">:#@1:==;0==.=:;%*;:%.@.=;%0:@=10*=:+::%==#@11@@@@0+==++1=+.#%*#:+*1#10#@#=:1*@;%*%@1%1+#0:%@1:*1#*1...=.;0:0@%*%;+::00*=@@1%0:+;:*##.@1%01@*.1%+#+=*0%:+%#*@;%0=+@.1+#%%=@+..:;%;%=.@+00@#%#1.:;:1++%=:0#*#:=.#@@*@%+:0=0@.+*##*.;%+:=10:=11+#==#1==</text>
+<text x="10" y="23.6" textLength="940" lengthAdjust="spacingAndGlyphs">%101.::+1=%*0.@:*11+;1+=;;.0=##@=%+:1*0;:%0@;:+0**=+0%+%.;=+@%%:.#%:#%::*;*#+10;:01%#1=:;=*;0.:0%+00#;==0:*+1+@;;;.0%0;%@*+%:=*;==0:@1+0::=%%+++*:*.@%:#;.1+@0@.:0#;@=*@*+*=0@#@0::.+%%.:%##@;.**=%:#10;0:++000;%.=*##@+;.%%=@=0@;@%**#*#;10*#:=1+:=</text>
+<text x="10" y="28.8" textLength="940" lengthAdjust="spacingAndGlyphs">;=%;@+=1.*+1:0=+*@+1==.;+:##+;=#==.@*+.;+0=;..+*#;+%%1;%=:.**;#110**%1.#..;%*%1=:.@;1#;;1%.#*0@%=.0#:#0+*1:=:;=%.@#:%=.%:=%%=0..##=@.*@*1%+%*.;0+%0+;%.@.;:0@#:==%%.1+@%==+@+@*00%+1.%@+:*@=@*.%=.+=1=:.*++#%%@+@0%*+@1;+:*;.@%@=;%:%;#00@+==.+.1#0@</text>
+<text x="10" y="34.0" textLength="940" lengthAdjust="spacingAndGlyphs">*#*1;11=.1:+1==+:%@%;:;%1+1;1+1+@+;=*::@.00%#*+0.1%@;;;***.1;.+:#;1.#0#+%:%%.0;.:1@00=@@;+;+1.%#1%::+.%1:**..;=:0.+=%#**0;.=*;%1;%;+@0+%#*;;@=+;+..1%#:0*;@@.@=.+01+0::0#%*.0:#;0+%1+:01;%;;@;;@#11;@.%11@=;%;10+:#:@#.0=@;%.%*::+:1*..+*;::0*#01:00</text>
+<text x="10" y="39.2" textLength="940" lengthAdjust="spacingAndGlyphs">1#00@+1;.@@;.@@1%:0110%@#:.%%%;1+%*@#*@;0+:%:;:@;%+@*=0%=.;*%=;%1.#@#:;1+@@%=#0+:@:.=:%@%1==0:1@#;;==1::1.@:;@0@0;%@@0:**%*=;#%.%=.#0%;%*10;:.:%0:=0%%=01+;%#=0@:*#;:=.#0*@=;#1;;%:*1@@=.#*#0*@@00*01:.@+#%#**0=..@1#@;@:@##1@%%%*1#%.#1#=#1+;%;0;:;</text>
+<text x="10" y="44.4" textLength="940" lengthAdjust="spacingAndGlyphs">0@;+.1=:0+*011;+0.1;%%..1=:;*::+*=@:=*.#:0=+1*#@.%0#%:##.@=;;11**:%;01@%=::@.0:%:=.0.=;0**1#1;#@=.+%1=.%1=*%0#=#.=*;1*@#@#;*.01+#*%.+:=:;*0=*@%%@1;=0;.##.+.;%+=+%@.*1**#=1=1=*:@1:%@1:.1@1.@;;+%::1%*++1111@=@.;=@1;:@%1#=@##.0*#11#01@.1=%+1:;;*:0</text>
+<text x="10" y="49.6" textLength="940" lengthAdjust="spacingAndGlyphs">:0++%.+:=.;#;#=;#*@++1+=:01;+@:00;#;+0+**=*=@0+.+:%=+#@;:=@1+=;.=.;;%0:++;1@#=0#%+%+**%;0::#=01.+%@1+::*1%@1#1=0*01;=*@%%:+:10;:0+1+**+#**;0.@0*#*11#.@.#0+.0;%=%@@;*.@%@=#0#%@*#:;1+;*++;=0::.:=01;1:#+#.0=@+*0#00@.:1;+#0%0:;@%=*+*1*.;=#@+%1.0.0.</text>
+<text x="10" y="54.8" textLength="940" lengthAdjust="spacingAndGlyphs">+01#+1+11@=+=;+*.0:=*#=0*+.%=+@#:*+:.0:;*0::=0=#1#;=#=+=#%:#0=%@1*@@%=%%;;#=:*1.1*:=@::+:#%.@=@+;0#;.@:=1%.@@%:=%:;;:=+.=*+@%*0#1*++0.#=0+:1%#%*0*1%@0*.;.0#.;:1+=:+1+01%.=10++#==+;%*1#+=#.%;.;%;:=::011;+=.++:#@::##+@.##%@#;#1%0..=@*@;*;;%=:*%@:</text>
+<text x="10" y="60.0" textLength="940" lengthAdjust="spacingAndGlyphs">1@:+1=@=1=#@*.#1=#+*%:#=#@%1;;@.+%++.+*@@@.*;;=@::@=;@.%;+++1@=:@%:.#+1;+%.%;=;*#@**=:1=%%%**++.;0*+@1=.:.1;#=#**%:.0++%+@*100.**.=+*=+=#=%0;0*.;0++%1*;1;;*;..@.0*:1@.*01;1:%0=%+:@..%++1*.=*0@+*0@*11#+;#:+=%#.**%;11;+11*=;;:*.:.=++0;#:.*#;#1@0*</text>
+<text x="10" y="65.2" textLength="940" lengthAdjust="spacingAndGlyphs">0#0+0+@::;*;=0###;+*%@=;#0=0.;*0;;.%;.10;*+%.+;;+001.*#.*@;.;#=+0=%%:%+%#@=#.+=:1..#:;=@0;*0=%=*:%;@#;:0;+#+*0%*+:*.*+;+#0#:00:@%:*@:=+;=+=;#*0.10@%1%#%=:+:@.;1#+%+1%:%+0+%+%:+;;00=11%;#.@;*:1+.01=#@0=@.10+=0*1#+=.%@+@+.:*1*0#0=011+=@1*:;#000%=</text>
+<text x="10" y="70.4" textLength="940" lengthAdjust="spacingAndGlyphs">#***##+.0%+11.1=##::.10#.+1;@*%#0;@@=%%1*;.%#::*=+*00@##%@+;.+1=:;=:@;.=#1;;10%#0;.++;#+01;%#:@#=%0+01%.##.;;;1.1*;=.%%%##0=@;=*@==;;+%#+00%==*%%1@:*+*:++%0+0.=%1:+=*@.:#++.00%++%%1:#=;%*+%@%=+#=*:#=11@*.@%::%0==+*;@::::0=@%0=;##.01.%;*%;@@.0..</text>
+<text x="10" y="75.6" textLength="940" lengthAdjust="spacingAndGlyphs">#10%=..11##.0#...%%;1+:@.*11::++++=0:=%%=;*1+:+0.%@+11++=+#:11#+11+;1.=*..0.;:.0@1+:@01%+.+@%=*=@:@#*##:.+*0:.;@@;+%+%01;;*;##.00###;;%#@#;+..;.;*#;@0:#;11@;0%1#.%*@;*..0#*0.:;;*0:=:=+.0@=1%;#:;1#0+:;=@##@:**0*1.#:;0==+;%1+#@@1;1;@;:.11@=.0@;@@</text>
+<text x="10" y="80.8" textLength="940" lengthAdjust="spacingAndGlyphs">@*++=#0#;1:+@01:=.1;%.@:0+@=@#;=@*01@0+==0#11%1:1=..%+#+.0@@.*%0;1:1::+.#*#:=1#00@=*;#;%110#@%.##0=%:**%01+%@+;%=11:=#%0:.**@;.0.%0++1**#.:+=%;+;*.#%.1;0*%+;+;#%#:=%=;=*=1001==%:.00;@1::0%;:1=#.=.#%=;#0::%;;%1.:%*@=#0.=+=0;#0*:*#=;%+++.0#;:.;%*</text>
+<text x="10" y="86.0" textLength="940" lengthAdjust="spacingAndGlyphs">1;**%..;1+=;+:1++10:@#1;=;:.0%%+0*:0+1@0@=:%.+=0*@%:*%=%*:1010@@01.#0.;1#*=+.*....:#=.1;=*.11@;=;110=#;@+*:;;:@.1=*#0100+@=;0:#@#=+0:%:=@=@.;@0*+@=:=+%:1+*+0:.1.*;#;1%*=*=0#+*0%1@011++.*;00#%1+.@;=@@.=:=.*%;@=%#*#*.;*.+=+.+#;1;1*%0+=0*.@;+0%*11</text>
+<text x="10" y="91.2" textLength="940" lengthAdjust="spacingAndGlyphs">%;.**1@:@+=10.#%@=:@10*;+;;01*#0;.@+::*.=**+%.*%#.#@@1:@:;;.==%+00:#0=%==.@+#+0#@%=0*%1*=%+:;+11+;:1*=@%==#1:.1.+.+0*%=;+;*@0+@.+##%*:#==%:%++#+1%;%;;+%:+1@..0%+0+0.#01@;+:%*101.:#%.+=@:1.;+@%.:00:%0#*.0*#:+%@+1@:1:%=*#*#*:1+@0#:@1.0@#10%@@*#=#</text>
+<text x="10" y="96.4" textLength="940" lengthAdjust="spacingAndGlyphs">1#;@11*=@#:;;;#:;;#==1#+11@.=#+100@+@1#+;%@1#0:1::=;*;0.#*@;.#.%@10@=%*@0##==+;:;1%+1*.1:.=**=+#+1@*;+%+%=#01*+**0*#:1#;10:=*@.1@%.;1:#==#1:.*#%=*;1=.*1#=0+@*1;#1=:*@%%==**:%:%#;%@%%@#=*.:;.%:0@;0*@@%..%1#1:11:#+:%%%1%*#1@;.1@=0.**%%::@1:=*0@1*</text>
+<text x="10" y="101.6" textLength="940" lengthAdjust="spacingAndGlyphs">=%0%+#0%0@110;#@@@=%%:%:.#%#+0*%*=.1@#%@;+:;1;+1%%+1:1%.@*1*%*+;+1.*@00;%**#=;*;+0**%;;0#1=%1@+@%:;:%#;=%=%@;*.@*=@:.@@**#11+=;:1@1@+%*%1;.@#:=*%#.#.@1*1.@:1*##+*%.+#*=;0@#*.#%@=:=+.%%==0;#=%%%1;*=#*.=+*0%@=:;;#@;%1+;0*=+*:=%:1..11@%.===10;%*@=</text>
+<text x="10" y="106.8" textLength="940" lengthAdjust="spacingAndGlyphs">%::...%+*+#1;10*;%#1;:;=1=*0=*.0+@*%:@*;=;*1+=%101.+*;@1%:@*%0;==@0=+:+.*#=:+%%.:0#0%@+.1:=*.*%*#0..@.;%=+1+;@;:11@+0*=0:*=1%00.+%@:*##+:.@#=;+0;;=.*#*+*;@:%.0;:%%+.*%:;+*;:++=:=1++@@:=%@0*@.%*:.1##;=%##=*%@;==101.:%.*01:;;0**.;0*;+;=::;#=:1#%:</text>
+<text x="10" y="112.0" textLength="940" lengthAdjust="spacingAndGlyphs">1:@*:0@0##+@#1:;1@=+#1+.@;=;##+;0=;%.*#;%.#***;%::=:#@;@.1:::@11+%@*%@;:@0.00*+##.@#=0=%.@0*+@.1=%%%%0;0;#=:=0=;1%1=+;#1##;#0%0:**@.@+;:.##:==;+0#+*+.0;1%10%#*@1#@*;+1.#*#00+::.;#==#+.@.#*+;+00=@1@*%111*=@+0#::=;.:#=10:++;+.;1%;1*.0:1%#@@@%=0%=</text>
+<text x="10" y="117.2" textLength="940" lengthAdjust="spacingAndGlyphs">=.@0+#*;*@=:###.*.==*+1;+0.+.%%1*:;:.#0@;%=*;#10:%0*=.+#:@+1:10:*%#*++0**;++=;=1.%*=@.%#@:1=+1*@=%#0*%:@;@10+.:*.1+@.#*0=%;01*@#*=*%#:%#*+#*+0.#:%1@+10+;=.=@:%1;#@%.##+;=1*;;*11@#+*#;.1%1.@#;:**%=@1:=;##@%;%#*@=**#1=+0+01@;=++;0;:;.@=%0+;1%+@+%</text>
+<text x="10" y="122.4" textLength="940" lengthAdjust="spacingAndGlyphs">01%@@1*+@%=#1*@.++;#*0+*@%10:=*.::@1%:@:*;:%0.;%0##+;+%:=*:;1=:=;#*@.;:=@#*.1*%+++:*#@%=10=.;*+@@@.1#=*:;.:==*.++0@;0*.*@01.@@%#@1+:;=1*#0*.@@1+;%%#+1%**++.1%#;==@+=;0@0+1+#.1.%+:+.1.;*;@@#11::*@0;+.0*:+@:;00%=10;+*:@===1@%+@.01..++@0=1+##+0@11</text>
+<text x="10" y="127.6" textLength="940" lengthAdjust="spacingAndGlyphs">:#@@;+1#@0.;===;==#=1.#0#0::#;.%0;0.111+*:@.*.+%++;0.@@0*:1@:=#:;00%+@*#%;=.0#.#;:@+:=0%.==1@.:##%:;=:#:=1@+**.#+11;:%=1++#=@%+@..*=00@@%=;%;.;.=0=.:1@=.*.=;#1.=;.#%1%0.01@;#00.11%0%%#1%=0%++=%=#=1@10%;*:*@@0%**#=;1%:*.#%0110#00@*@:;1#===%;*##;</text>
+<text x="10" y="132.8" textLength="940" lengthAdjust="spacingAndGlyphs">1#.0*+=@1:.:00%.#%**=*=%@0+:00.=%#00.@*;+%%@++;=:=+%:1+:#@%=*#;10==0*@=;1000+=.%%1.00;=*01#*+%.0.;+;%;*==0@.*=#*:=0=#0%@#+=01#:%+:@#@@.+=;%:@.%@#.%@=%0*;;:+=::;.*@+;0.=#;#*@+#;@:@+%*0.=#.;.1.@:%1=%*+=1#;1==+0..@@*:;0+%*=:=00;10;@#.1:@1;;0=%@%%#</text>
+<text x="10" y="138.0" textLength="940" lengthAdjust="spacingAndGlyphs">+%=11==###.10#@*0@%.*%%;0%@:*+:;.*=#*#%1%;11%=;0=#1:+::=1#+;+.0*1=1*1%#0@%%#=;.1+*%1@::@11#;#+00=.;.#::;=*@#+0=:%@##=+#*@+1@%+:*:=@;:0+.:1.*;:%#0#+%*;.:%%.=#1:0;%+.#.#.@===;+:@++:@.0*@;%;@.*=%+0*::0+1;101;=%;*:.;*1#=@++*=@:1=0+:#0%1+1:%:1:0=@#*</text>
+<text x="10" y="143.2" textLength="940" lengthAdjust="spacingAndGlyphs">%;#:1##+0#@=.=:+@;;@*+=0#.#+0%+;00*+:**+%1;%#*@.#0;.:00%:;#:#%+@*@:1*;%=;@=011*+01.:;%;+%@=#+*;=%++1=::@%.##=0#:+%#%*@.%00+%%@@*#=.1#@1#101=**::.#++.;=+@#:%;#*#=:100+.:01*110=+*##@*%*:%*1;1.0@@;;#*@0%@:%*.#:@:@@:;:#11=#.1;@%0%#.0;:@+.0%@1;@.*:@</text>
+<text x="10" y="148.4" textLength="940" lengthAdjust="spacingAndGlyphs">=;*0;#+0=#0*+0:@:1%.+=+1=**@@**%%=.*:;;%;::@;0;;=*;;11=1%1:@@;=0==1%%:%:+=+@+:=#0@#11..=@01;.;1@*.:#@1*.00**@0+;#1001=.*%;=;#@#::1=#%#%+0*:*=:#:%;*:@%%.;#=.:%#++:;+:;0@.;.%+@*11#11;++%:#+;;++%.1@:;#1::@##;*1==@.+:=*1@@+0*%0+;01;;+*#+++@;1#;*@1;</text>
+<text x="10" y="153.6" textLength="940" lengthAdjust="spacingAndGlyphs">1%.;*#.:%@#;+=+#=:==*;*;#.+#%*0:%@1@1::@1.:.*:+@;%@.@+0:@100@.:0;=%*=.%@+00*.+.:;=*;=.:*;=;0;*#=:;#+%*.#+=11#:1#=1.0===@=*.%++.=;*+:1+=#@1=0**:0+===.:*0*+..10*0+10++1@.*=%*@1;:.;1#1;:;:1:=.%+*%%#*:;0*;@:*.+#=1@;@0#=0#@+#*;.1:;=#:1=:#:%1.*#1.:*1</text>
+<text x="10" y="158.8" textLength="940" lengthAdjust="spacingAndGlyphs">=##;#;#+=;@;@=::@+=*=+*%#;1:%:#+.:*:000.;*.*;@#000:@;%;:*1;#01:@=.==@1#0:%;1#:@%@;+%%=:=%=0:@@%0::+:0*;.0#%1@%@::+%#**+:*;0#*1:*=#1;::*1:1*=+1;%:%%#1*%*;%%@1.=*0=;;.#==:;#..;%#=+0%=#%0=@*1;::=1%%=#:;:1::@0..++:%..:;+%#%;+.+@@.+0*%#+===1*:%@.=@0</text>
+<text x="10" y="164.0" textLength="940" lengthAdjust="spacingAndGlyphs">@::+=;#*:;:01==**:0@@110+;*@;+%..;1#:111@%+@#0#%0.1#0:@@+0.10:=0*%@;;.%;#:0:;+1#=%1+:#.#0.=0=.#1.;0+.@**;=**01.;;:.@:1@*%1%.;@@0=+#.11*=%0*@.=*0;=:1:.@@+=#=:=:@1%+.;@+#**#==#@@;:%*##;+:%%@%*=*#:+.+:=.%;+@0:;0#+#:=1;%1:1;00%=0@*=;@@@#%=.0*..0%;:</text>
+<text x="10" y="169.2" textLength="940" lengthAdjust="spacingAndGlyphs">+%=@1.@@%@.+#*1@#00:#:%+0*%#@%@0:=1@#.=*+:+#**+:.%:*=+#.0=#+;@.=:++%***:0:@1;#*0*0#@@#;=@@.=010.@=%*%@.**=#%:=.;:*+.;@=:0:1:1.:1@=0+%;1=@1;=;#%#0=#.;#@%@+@*@1;*+1+:0;:+1+;*#.;:*;==*.0+@@@:@%=*##01+0.#0*@++%%;:%=1+0;#=%:.;:10=0=;#:@.=*1*:;#=*@.#</text>
+<text x="10" y="174.4" textLength="940" lengthAdjust="spacingAndGlyphs">*;:+:.=*0.;+;#0%=+0:@:0:;:.@1*+%.;@1.#;;#+#;#.:;=+=+;:=.#%*:.:@:0=+#=%@.1=*.*1;#%@+10*;@%*;:+1:@11#*:@0%=.;:@=0=.#10=+;*0%0%@#0@@.%+#=:;.=1*=%%1@0=1%#@:#*=:+.+1#%++01@.0%*%=;*%.@.:+==%.1+0%#==:..1=0.*%:11+.*;%:+@10#.=%*.#++11+:00.111..%:.00@#+;</text>
+<text x="10" y="179.6" textLength="940" lengthAdjust="spacingAndGlyphs">;=;@;%=@;*1001=..#*1;:=:+*+::.%:11#=+0*==+@1#0+1=#1#%%.@@:=%0@.+=%0..@.*:++:=+*%%*%%.##0:=#1@+00*:*;@1@@1*=@0;*::*1;+:1.+1#=1:;*+0*+.:0..@%%@00@*0.@*0+;=:111*=%@%=1#=.=@==@:*#:1=*..1%.=;=0%*.*.*::0@;.1.:*1=0.+%@.0;0+0.@#%%%##1#0::#00@@#+:#+1+**</text>
+<text x="10" y="184.8" textLength="940" lengthAdjust="spacingAndGlyphs">0;:011;1+%.=1+*+%%;=+;@;*+=*1.@%#*.;#*@*=1*:+#=%0@@#*:1%0=;.00@;1@0+01;=%*.*:1:1:@;@:;@00=@1.=:+;+0.%#;;0#%1@0**:.:.:0.00:;0#*:.*0..0*%%;*@=;:0;%;1@%=*;;=:*@#:+0#=0+0@#%;=:11:#%0.#*@0*;+0=.+#.+#1::1:1*%1*:*=*1%:0..00;:;%#0==:;:@#;0+%.%+0*#++%01</text>
+<text x="10" y="190.0" textLength="940" lengthAdjust="spacingAndGlyphs">#;#:@%=0;.%+.10.11+0.1;%+**:;#*;0@:0=%%%=0#.:.+0=.::@;#*%#.;0=:*;:0:1+*::*#++;:1%@0.##%1.%%:++=;%=;1;+:=*1+*=.0.**0+#@%0*@1#@%;:0==#=::+*.%:**.#@;.+=:**@0=:*+;0=1=#%;;@0@0++0.@.#.:+==@:##.;;=:0=##;@%@.1+:##10+;;##@%1+0:=+*@#11:;@***@1;;;=+@%##0</text>
+<text x="10" y="195.2" textLength="940" lengthAdjust="spacingAndGlyphs">+@=##.0==%+=@;0@%*@=.=%=101+.=.;1*:@#1.1;%;;*=0.*=:==##+*@@=*0+*#;.#:1@#@.*.1#*0=1#@:0;+*=%+1=%##1+#;000@@.*.:=;=0#01#@*#=;=;;%;1;.0##1#=%%%:01;#.%#+=;:*;::=##01+.#1*;*=1::+%*#+#0:+:+0#+0*=+=.+@;@:1@1%#:*+0;*=.:*%+:%@*@..;=.=.;.@1+@@1.#:;*@:.@%</text>
+<text x="10" y="200.4" textLength="940" lengthAdjust="spacingAndGlyphs">..%;+#0@.;%%*00%%@1@1=0:*.=;1=*00...%:#+.1*100;=;=;#:;*..*;*=0@:1=#1@=@;.0;%1+0@+##01.+0#.+1@*@=0#*%+#*==00#%@+*;;1%;+%%11:%..%++*%#=#;=+%*%@=:*1+**+@@0*:1+;%1;=;%::%.1+..@;%=##11%++.@+.:;@01;+@:*%:10#0.#@*0#0#%#;%.#*=@#*=@#1+1#=%1#.;:#=0+0;**0</text>
+<text x="10" y="205.6" textLength="940" lengthAdjust="spacingAndGlyphs">:.%+..%0=:*0.=.+.*;.;+..@0%0@@@1:=;;:1+@@;.;0+0++*=+@=;0@#@0+;#.11#@#:%:==+@%1=*#1#%1@#*%0.*:+*%0%@%@%@1:*1#:0+=::1:*@.==*;0*1=@#++*;0+=:@%*+%#*.0%+#@@%@1+##=1=.:::.1=1;*%@@@1#*.=+%0+==;0*#.#1;@=..;#1:*@:+.=#*0:#.:**@#1#:%@*%%1:.+:;=*00%;1#0*@+</text>
+<text x="10" y="210.8" textLength="940" lengthAdjust="spacingAndGlyphs">+1@=;@@*+*%1*1%+;@01#.;.#10=*0;1#%@;#:1@:**@;0:.1=0#0+@0=+00+@##;%*.;1#%%%*+%0:1.0;0.=0.%*=1.*0:=%=.#*1:*0:+%%%#+.+;1.%*@;==+@#+=;#*.;.=:;#@%+#0%%@@;=:;::%:;1;@**0:;@:;1=%;=+=@**=0+*::@*0.:1@@%*=1*@@%1.01%1==*%#+.=%:=@1+=#:..00##1%;.@+@1:##;;;0</text>
+<text x="10" y="216.0" textLength="940" lengthAdjust="spacingAndGlyphs">0=:=%;%+1.0=%*=*%.%*:=0**@;%=:1=*;:00#+#:.110*#0+;;++0#;.+@:#1=:11+++=01@###+0%1*:*%*;*@:=*..:@@**1+#.101;*.;;%%=+10;*%+:.11#*1.@..+#@;0@+0##@=:+##=#1:0=0%*++=;@@:**;%.#01@:*#%#=@=+%=.%%:=0.1.*;%0=%+%*#*0::.:@*+0;:%10@0##11*#%@0%@%*:.:%:+1#@%#@</text>
+<text x="10" y="221.2" textLength="940" lengthAdjust="spacingAndGlyphs">;..1%;1;%;@0:@+01#+;;.1*1:.%=:0%=%.%.;=@0:#%%;0@%0;=;+**#0;.+:%*+0.+*.0#.@@1;#@1##@.@=#@%*1..%.+1;+..;#*%+::;=%0*%.@:1=%.#01##@*;=@@;+;;0;@@=+1#@;1.@*%+=1@#101+#10;0@+=01+1%0*;1@*@+:#1%*=#.*@==*1;+*#;1:*:%:*%1=:10;==0#+.#=1.@.1+*:=+;:#1#*1=%%=1</text>
+<text x="10" y="226.4" textLength="940" lengthAdjust="spacingAndGlyphs">0=@@;@@0#;.=*.0=1+:**.@=*0==+.###1*+1=:=0;.*=%#+.=.;:+%1*:+0%1:0#..@1#%*.=01.=0=+#*0;+@+;*%.==@*@@+**=+#:1#==0;++#=:%@+=++:1::#1====:++1+:;1+*#.%.@#=0:.:#:#@0@=@=:1;@:#1*@;010%=1;=*01%:.001#0%::;#*0%:.0:1;.+;*.@=%:1=%=*+@#;+*%#+.@0.0#1@@@#;=0**</text>
+<text x="10" y="231.6" textLength="940" lengthAdjust="spacingAndGlyphs">1@=.0@:==0:*0:1#=@0@*:;.11==*.@*;#::=:#=#0;%+%#010.+#0;1@01+*:+;*:;%+*#%0=;1.%::0@0;#0:%+;0:*11%10;*:0:101**%#%1+@=0++0.1001:%010@;:@:%;*.=#0@=0.#==1@;1##*@+;;%0@=.#;=.@0=+0@1@%%%;:@:0*:%*=%%0@*#=%.*:00@0.:=:%1.1:=@:=1:*%1=@0*#*+@;01*=01@.@;;@#</text>
+<text x="10" y="236.8" textLength="940" lengthAdjust="spacingAndGlyphs">;0:*@0=+00;:.;+:+=.;0#*:@=#%*=*#0*%%*+.#;*@0:%=.:%:#@;;;0:#:*%+#+;:@.;%+1+*:;#.+**;=;0+;*@*:0.#@0:.%.#0%%0@1;0:1==.;=.##@#%%*#:=@;@:1;+*1:11*0=*;;#1;@#+:0=.=0==;*##%*0;:*=%+.+.%=:.*%;:1%1.=;11=1=;:.*#%.:1%;00+@1..;+.0%*.;+=:*+%=.%=;1=.#=:.*#+@:</text>
+<text x="10" y="242.0" textLength="940" lengthAdjust="spacingAndGlyphs">=1@*=:*:*=@:%0+*+%*1;:..*0+#1%#:@*#@*1#+:=:%@@@%#=;;;..1@+1:+;;@=#%;:*+1;:1#;.1+%%%%%*1##=..=#+0*++:%*#;+=@==.##.@@*:%#;%0;.==:1;+:.%...+;##:@@:*%:011:01::1@:#+#@0++:+#0@+#1.;+=.:%::=.#;%#1@#100=;%@;*@0;.0@:.0.@00#@..+%111;;101+*.%*@.@+*0#+:*+%</text>
+<text x="10" y="247.2" textLength="940" lengthAdjust="spacingAndGlyphs">*.00*.:#;=:@..:0#;=%=#@1.@;0*@=+@*#.%.10+@#=1#:+0#@.#..%:*#=#0:#.++1:+*::@@01=.:*0%;*%@@1+;%.;0@+.+#%..%%;@;*..@*:0=@%=0%1=%;:=@#*+1+0=;.==0.;:#:+@+0.*1#%+%=;;.00#=;+.0.1#1:;.;;:%@%:=.1;:#..%%1#1+=%;.@=1+@%+1:+;1+#0:0+0*=+.*0%:+0;.**0+1#.1+##*0</text>
+<text x="10" y="252.4" textLength="940" lengthAdjust="spacingAndGlyphs">=%1##=+0.%:@%@.+**@+;@.:#%.1=;;.+:=++:.#@:+01#@0@:;+#::@*=:;1+::+#0%10+%;#+10#0#.#=@1:%%@;##:@*#@0%*+@1#=*10@+%@@#0.#0:=;%+@1+0*10::..@;*;1+%1#=:*0#==%:@1*:*0#1+#==#:.%@#0.*;+0=#.=;+=.0@1:=.=00@++;+.0;@.+#:1#.1;%0.1;:=#0;=;+::;:%1*10*#@%0*#1=@@</text>
+<text x="10" y="257.6" textLength="940" lengthAdjust="spacingAndGlyphs">=%1+@+@:*0=%0##@:@@@.%;;@*+.+=0==+*#:=@00@%+%=:0:+=#*=%::=*1#@;;=;.;1@;1#.*0==%:%:++;*.0+..@;%+*:=%:1:.=;1*::0#1=*..=*;;.@=+:=#@1@%==#.+0:=*;=1@#0:%%;01%*=:@10.*:@.*@%;10*;+0@0+=01;1*;@.%1*+1=.@..###=;+0=#1+0@#@;%#:+0:++0+;.1#%*%*:0#@:@0%1.:;@1</text>
+<text x="10" y="262.8" textLength="940" lengthAdjust="spacingAndGlyphs">.==;+:*.:+#1+;.:%1%*#1#:;1%@%00:1@*0=;#0:%:0%#1*+0..#1#:#:+%=*;;;.0+%:==1@#0.+.;*;#1#=+%00;+#:#@#+1#*;.*.;%:;10+==.@1;%#%;*0+0=%1@;%@@=0%+.+1;:**;;.:.%@.@0.:@@=%=+*;10;:10=:@%10*.*%@:%#@:;*+#%@%::@;.;0000:;+#+:01*+*1:.*@.#*+=00@@:@010:;;@0.=+.1</text>
+<text x="10" y="268.0" textLength="940" lengthAdjust="spacingAndGlyphs">:1=#=@10.=0@=+%;+;00+.%#=;=#1=+;1*=0:*+.:1##==+1%*1@@*1:.1@.:1=1#+0#0;1#**=:.:*00;1001:11@;;@%1+@0:0+%;0*%;%;.%@1%@*.:=%*;@%.0%*#*1:1:0;**@@.00;:%+#.+%0;@;%*@#1@#+1****=1;1=@01;*@;***=0#:#%::@0:=%+:+:.@:.;+@;.0;.@@**@+.#%##*@=1+0*%%*#@;+::+:*+%</text>
+<text x="10" y="273.2" textLength="940" lengthAdjust="spacingAndGlyphs">:+11;1**;+0.:%*;1#:@*:+#=0..@#1%#+=.1@;1*.@;=%=1=;:;#1=*0;00+*1;01=@1@@1*;*0%:*=*::+#1:#=*;:=1*=:%1#;;:#%#+0:*=.%@@0:%0+.@=+1*0=.:=+;%==*%10##;;110%@*:1+..;#%:0*%1..%.%%=:0;.**;#0:%1=*%.@0=@@*::+*::;.0:.11.@=:@=00*+0+..=@;@0@+#.##1%0#%=1;@*=;00</text>
+<text x="10" y="278.4" textLength="940" lengthAdjust="spacingAndGlyphs">+1#@**%.#+0:*1#+1;.:0@#%.1#:0%;#0:*.%%+;=::0*1+#0@1@0+=%.1:.+@;*=%@1#::.;@#@%%:1@%=+:.#1@01#.**0.:%000;+;=.@=:0+%%.@=1+=*%;+.%@1*:#1%.:.:1*@.*@*%#@:@1##=+;+#:*=;**;1%%:===:*0=.0+=%.:#%@@***#@%=+=+*0%@0#@=+;0=+0%%*0#..+##0%+0%*..;*;%#0..;%+=#1+.</text>
+<text x="10" y="283.6" textLength="940" lengthAdjust="spacingAndGlyphs">=+1%+0==1+%@1.0:;*#%*+:%=.%0::0+*:+*@0:#=+=**=**::#1+#%%11@@%%#+=*..=#=*+#:+;0:%%10=;%@=%:#1.%;%10#110%0%*0+=#+=@:=;.@*:;%=*;@=.=;..#:*+1@1*;*..;0=+=0+%0=:;0+0+@+=0:0.==;++@#=1=:@=*:#@1#::@:::+11;;:#;@..#1...***.=.0*@;*+@@;.:0=#.@%;%%=#%;+*%#%0</text>
+<text x="10" y="288.8" textLength="940" lengthAdjust="spacingAndGlyphs">#1=@#=*.%+%=#*+;+=@%.#*=1;+*0+%:;#;=*:+@1;#=+#%:*#..+0+%.:1:=@=%*::+.+00=0;.1%#=%+;:*%:.;0@@.=@.*==1.%#+1*%+.;%1%#1;:+*1@*@%:*#01%=#@0:.=%#%.1:*#1@:#=;=#;+.+1+;@:+@+%+:++:1*:=;#%;*0++.+=01:@0=;+*;1%@1*=;==1;#+#@=;1@1%%.0%*.@0010++;:@%1*0*0:#..0</text>
+<text x="10" y="294.0" textLength="940" lengthAdjust="spacingAndGlyphs">+@+:=+%1=:%@+;;=@:%.=#:01.#+.00#%@#0*..:;%#:1%0..*;%:%+.11#0#1%#%#%%+#+#@#:@.+##**+.:1**;@+=%.+.@%@1%0.%=0:@;@+#*#**0.*#..+@.+:=;#%;.*..1;##@%=:+0*.@..;@#0:.=;*0:=0:#;.;=0:@=+:#;+0.@0#+0=0#:.++:%+=:1:*::#1:+=;.*%1%+.*1@;0+#==:#+%#=;10:+:;=1:.:=</text></g></mask>
+ <linearGradient id="full-terminal-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081211"/><stop offset="1" stop-color="#0b1019"/></linearGradient>
+ <linearGradient id="full-terminal-title"><stop stop-color="#b8ffe1"/><stop offset=".62" stop-color="#c5b4ff"/><stop offset="1" stop-color="#f8bfd7"/></linearGradient>
+ <linearGradient id="full-terminal-beam" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#afffdf" stop-opacity="0"/><stop offset="1" stop-color="#afffdf" stop-opacity=".2"/></linearGradient>
+ <pattern id="full-terminal-lines" width="8" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H8" stroke="#90b5ad" stroke-opacity=".09" stroke-width=".6"/></pattern>
 </defs>
-<g class="ascii-phase" opacity="0" clip-path="url(#ascii-panel)" pointer-events="none">
- <rect x="603" y="12" width="343" height="276" rx="18" fill="#080b10" stroke="#424c50"/>
- <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="8.5" fill="#83b19c">
-  <text x="616" y="28">●  TERMINAL / ASCII RENDER</text>
-  <text x="932" y="28" text-anchor="end" fill="#d9c7ec">vsf16</text>
-  <text x="614" y="59" opacity=".36">01010101</text>
-  <text x="614" y="72" opacity=".32">:: init()</text>
-  <text x="614" y="85" opacity=".28">.. render</text>
-  <text x="934" y="98" text-anchor="end" opacity=".35">[01101]</text>
-  <text x="934" y="111" text-anchor="end" opacity=".28">[10010]</text>
-  <text x="616" y="274" fill="#9fdcb8">$ cozy-cat --ascii</text>
-  <rect x="714" y="266" width="5" height="9" fill="#9fdcb8" class="ascii-cursor"/>
-  <text x="932" y="274" text-anchor="end" fill="#b9aacb">[ render OK ]</text>
+<g class="full-terminal-phase" opacity="0" clip-path="url(#full-terminal-clip)" pointer-events="none">
+ <rect x="1" y="1" width="958" height="298" rx="26" fill="url(#full-terminal-bg)" stroke="#4b8f79" stroke-width="1.5"/>
+ <rect x="2" y="2" width="956" height="296" fill="#578f79" mask="url(#full-terminal-glyphs)" opacity=".10"/>
+ <rect x="2" y="2" width="956" height="296" fill="url(#full-terminal-lines)"/>
+ <g font-family="Menlo,Consolas,monospace">
+  <rect x="1" y="1" width="958" height="31" fill="#132321"/>
+  <circle cx="22" cy="17" r="3.7" fill="#f3a5b3"/><circle cx="36" cy="17" r="3.7" fill="#e7c68e"/><circle cx="50" cy="17" r="3.7" fill="#91d8b8"/>
+  <text x="68" y="21" font-size="12" fill="#a8cfbf">vsf16@cozy-os: ~ / profile</text>
+  <text x="935" y="21" text-anchor="end" font-size="11" fill="#a8cfbf">ASCII / LIVE RENDER</text>
+  <path d="M16 32H944M16 266H944" stroke="#315648" stroke-width="1"/>
+  <text x="54" y="59" font-size="15" fill="#a3d8b8" letter-spacing="2">✦  COZY CODING CLUB</text>
+  <text x="51" y="121" font-size="52" font-weight="bold" fill="#6f9c91" opacity=".17">hey, i'm vsf16.</text>
+  <text x="51" y="121" font-size="52" font-weight="bold" fill="url(#full-terminal-title)" mask="url(#full-terminal-glyphs)">hey, i'm vsf16.</text>
+  <text x="55" y="160" font-size="21" fill="#c6d9cd">Building things with AI &amp; a little curiosity.</text>
+  <text x="55" y="191" font-size="18" fill="#a8a7d1">Automation · Software · Intelligent systems</text>
+  <rect x="54" y="221" width="303" height="36" rx="7" fill="#102821" stroke="#527b6b" stroke-dasharray="3 2"/>
+  <circle cx="73" cy="239" r="4" fill="#8df3b7"/>
+  <text x="89" y="244" font-size="15" fill="#b9efd0">eat. sleep. code. repeat.</text>
+  <text x="373" y="244" font-size="12" fill="#79b4a0">[ OK ]</text>
+  <text x="24" y="286" font-size="11" fill="#9ad5b4">$ cozy-cat --ascii</text>
+  <rect class="full-terminal-cursor" x="155" y="276" width="6" height="11" fill="#9ad5b4"/>
+  <text x="480" y="286" font-size="10" text-anchor="middle" fill="#729b91">RENDER COMPLETE</text>
+  <text x="936" y="286" font-size="11" text-anchor="end" fill="#c8b3e8">powered by curiosity</text>
  </g>
- <path d="M615 35H934M615 260H934" stroke="#34433e" stroke-width="1"/>
- <g mask="url(#ascii-glyph-mask)"><circle cx="759" cy="139" r="111" fill="#c6a9ed" opacity=".10"/>
+ <g mask="url(#full-terminal-glyphs)"><circle cx="759" cy="139" r="111" fill="#c6a9ed" opacity=".10"/>
 <g class="sparkles" stroke="#c6a9ed" stroke-width="2.4" stroke-linecap="round"><path d="M624 58v16m-8-8h16M879 95v20m-10-10h20M855 41v12m-6-6h12M646 185v12m-6-6h12" opacity=".9"/></g><g fill="#f3c7d7"><circle cx="687" cy="38" r="3"/><circle cx="895" cy="175" r="3"/><circle cx="607" cy="140" r="2"/></g>
 <path class="tail" d="M819 205Q874 193 860 157Q856 144 843 152Q838 157 843 165Q852 184 815 183" fill="none" stroke="#d8b7a9" stroke-width="16" stroke-linecap="round"/>
-<ellipse cx="757" cy="185" rx="65" ry="55" fill="#e6cdbc" stroke="#dbaf9b" stroke-width="2"/>
-<path d="M700 116L696 54Q696 43 705 49L739 76Q758 71 776 76L810 48Q820 43 819 56L815 117" fill="#efd8c6" stroke="#dbaf9b" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="757" cy="185" rx="65" ry="55" fill="#e6cdbc" stroke="#e8b99a" stroke-width="2"/>
+<path d="M700 116L696 54Q696 43 705 49L739 76Q758 71 776 76L810 48Q820 43 819 56L815 117" fill="#efd8c6" stroke="#e8b99a" stroke-width="2.5" stroke-linejoin="round"/>
 <path d="M705 58L710 91L728 78Z M810 58L805 91L787 78Z" fill="#e7a5b1"/>
 <ellipse cx="758" cy="117" rx="66" ry="49" fill="#efd8c6"/>
 <path d="M747 78l6 12m6-13v13m12-11l-5 12" stroke="#d1ad9e" stroke-width="3" stroke-linecap="round"/>
-<g class="eyes"><ellipse cx="735" cy="115" rx="6" ry="9" fill="#394047"/><ellipse cx="782" cy="115" rx="6" ry="9" fill="#394047"/><circle cx="737" cy="112" r="2" fill="#fff"/><circle cx="784" cy="112" r="2" fill="#fff"/></g>
-<ellipse cx="720" cy="132" rx="12" ry="6" fill="#eeb0b9"/><ellipse cx="796" cy="132" rx="12" ry="6" fill="#eeb0b9"/><path d="M751 129Q758 125 765 129L758 135Z" fill="#b6788d"/><path d="M758 135Q751 145 744 137M758 135Q765 145 772 137" fill="none" stroke="#ed9cb4" stroke-width="2" stroke-linecap="round"/>
+<g class="eyes"><ellipse cx="735" cy="115" rx="6" ry="9" fill="#394753"/><ellipse cx="782" cy="115" rx="6" ry="9" fill="#394753"/><circle cx="737" cy="112" r="2" fill="#fff4df"/><circle cx="784" cy="112" r="2" fill="#fff4df"/></g>
+<ellipse cx="720" cy="132" rx="12" ry="6" fill="#eeb0b9"/><ellipse cx="796" cy="132" rx="12" ry="6" fill="#eeb0b9"/><path d="M751 129Q758 125 765 129L758 135Z" fill="#b6788d"/><path d="M758 135Q751 145 744 137M758 135Q765 145 772 137" fill="none" stroke="#f1b3c6" stroke-width="2" stroke-linecap="round"/>
 <g stroke="#ad8e87" stroke-width="1.5" stroke-linecap="round"><path d="M704 127l-19-4m19 11l-19 4m127-11l19-4m-19 11l19 4"/></g>
-<rect x="681" y="166" width="154" height="83" rx="9" fill="#73618e" stroke="#c6a9ed" stroke-width="2"/><rect x="688" y="173" width="140" height="68" rx="5" fill="#453c56"/><g stroke="#c6a9ed" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="code" d="M742 194l-12 12 12 12m32-24l12 12-12 12m-10-30l-12 35"/></g><ellipse class="paw-left" cx="696" cy="239" rx="14" ry="8" fill="#efd8c6"/><ellipse class="paw-right" cx="820" cy="239" rx="14" ry="8" fill="#efd8c6"/><rect x="670" y="249" width="176" height="7" rx="3.5" fill="#a08ab9"/>
+<rect x="681" y="166" width="154" height="83" rx="9" fill="#73618e" stroke="#c6a9ed" stroke-width="2"/><rect x="688" y="173" width="140" height="68" rx="5" fill="#243740"/><g stroke="#c6a9ed" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="code" d="M742 194l-12 12 12 12m32-24l12 12-12 12m-10-30l-12 35"/></g><ellipse class="paw-left" cx="696" cy="239" rx="14" ry="8" fill="#efd8c6"/><ellipse class="paw-right" cx="820" cy="239" rx="14" ry="8" fill="#efd8c6"/><rect x="670" y="249" width="176" height="7" rx="3.5" fill="#a08ab9"/>
 </g>
- <g class="ascii-scan" opacity="0"><rect x="604" y="15" width="341" height="19" fill="url(#ascii-beam)"/><path d="M604 34H945" stroke="#c1f5d6" stroke-width=".7"/></g>
+ <g class="full-terminal-scan" opacity="0"><rect x="2" y="0" width="956" height="24" fill="url(#full-terminal-beam)"/><path d="M2 24H958" stroke="#b3ffdb" stroke-width="1"/></g>
 </g>
 </svg>
