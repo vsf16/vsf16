@@ -8,6 +8,10 @@
 
 *Curious by nature. Building by choice. Learning every day.*
 
+[**✦ Explore my interactive portfolio ↗**](https://vsf16.github.io/)
+
+<sub>Cozy Developer Universe · Interactive cats, projects &amp; a little terminal magic.</sub>
+
 </div>
 
 ## 🐾 A little about me
