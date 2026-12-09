@@ -1,0 +1,685 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">vsf16 — cozy coding club</title><desc id="desc">An animated cream-colored cat with a lavender laptop beside a developer welcome message.</desc>
+<style id="cozy-motion">
+@keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}
+@keyframes type-left{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes type-right{0%,100%{transform:translateY(-3px)}50%{transform:translateY(0)}}
+@keyframes tail-wag{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-7deg)}}
+@keyframes code-glow{0%,100%{opacity:1}50%{opacity:.55}}
+@keyframes twinkle{0%,100%{opacity:.9}50%{opacity:.35}}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+.paw-left{animation:type-left .8s ease-in-out infinite}
+.paw-right{animation:type-right .8s ease-in-out infinite}
+.tail{transform-origin:819px 205px;animation:tail-wag 2.8s ease-in-out infinite}
+.code{animation:code-glow 2.4s ease-in-out infinite}
+.sparkles{animation:twinkle 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.eyes,.paw-left,.paw-right,.tail,.code,.sparkles{animation:none!important}}
+
+
+
+
+/* 20-second cycle: light -> ASCII -> dark -> ASCII -> light.
+   Underlying palette switches ONLY while the full ASCII layer is opaque. */
+@keyframes cycle-dark {
+  0%,32% {opacity:0}
+  33%,80% {opacity:1}
+  81%,100% {opacity:0}
+}
+@keyframes cycle-terminal {
+  0%,20% {opacity:0}
+  25%,40% {opacity:1}
+  45%,65% {opacity:0}
+  70%,85% {opacity:1}
+  90%,100% {opacity:0}
+}
+.cycle-dark{animation:cycle-dark 20s linear infinite}
+.full-terminal-phase{animation:cycle-terminal 20s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.cycle-dark,.full-terminal-phase{animation:none!important;opacity:0!important}}
+</style>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff9fd"/><stop offset="1" stop-color="#eee8fa"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a080c9" opacity=".13"/></pattern></defs>
+<rect x="1" y="1" width="958" height="298" rx="26" fill="url(#bg)" stroke="#d8c9ea"/><rect x="2" y="2" width="956" height="296" rx="25" fill="url(#dots)"/>
+<g font-family="ui-monospace,Consolas,monospace"><text x="54" y="59" font-size="15" fill="#965575" letter-spacing="3">✦  COZY CODING CLUB</text><text x="51" y="121" font-size="52" font-weight="bold" fill="#4d395f">hey, i'm vsf16.</text><text x="55" y="160" font-size="21" fill="#645477">Building things with AI &amp; a little curiosity.</text><text x="55" y="191" font-size="18" fill="#6c607a">Automation · Software · Intelligent systems</text><rect x="54" y="221" width="303" height="38" rx="19" fill="#e9ddf6" stroke="#cbb7e3"/><circle cx="73" cy="240" r="5" fill="#438469"/><text x="89" y="245" font-size="15" fill="#59446e">eat. sleep. code. repeat.</text></g>
+<circle cx="759" cy="139" r="111" fill="#a080c9" opacity=".10"/>
+<g class="sparkles" stroke="#a080c9" stroke-width="2.4" stroke-linecap="round"><path d="M624 58v16m-8-8h16M879 95v20m-10-10h20M855 41v12m-6-6h12M646 185v12m-6-6h12" opacity=".9"/></g><g fill="#f3c7d7"><circle cx="687" cy="38" r="3"/><circle cx="895" cy="175" r="3"/><circle cx="607" cy="140" r="2"/></g>
+<path class="tail" d="M819 205Q874 193 860 157Q856 144 843 152Q838 157 843 165Q852 184 815 183" fill="none" stroke="#d8b7a9" stroke-width="16" stroke-linecap="round"/>
+<ellipse cx="757" cy="185" rx="65" ry="55" fill="#e6cdbc" stroke="#b48e86" stroke-width="2"/>
+<path d="M700 116L696 54Q696 43 705 49L739 76Q758 71 776 76L810 48Q820 43 819 56L815 117" fill="#efd8c6" stroke="#b48e86" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M705 58L710 91L728 78Z M810 58L805 91L787 78Z" fill="#e7a5b1"/>
+<ellipse cx="758" cy="117" rx="66" ry="49" fill="#efd8c6"/>
+<path d="M747 78l6 12m6-13v13m12-11l-5 12" stroke="#d1ad9e" stroke-width="3" stroke-linecap="round"/>
+<g class="eyes"><ellipse cx="735" cy="115" rx="6" ry="9" fill="#352939"/><ellipse cx="782" cy="115" rx="6" ry="9" fill="#352939"/><circle cx="737" cy="112" r="2" fill="#fff"/><circle cx="784" cy="112" r="2" fill="#fff"/></g>
+<ellipse cx="720" cy="132" rx="12" ry="6" fill="#eeb0b9"/><ellipse cx="796" cy="132" rx="12" ry="6" fill="#eeb0b9"/><path d="M751 129Q758 125 765 129L758 135Z" fill="#b6788d"/><path d="M758 135Q751 145 744 137M758 135Q765 145 772 137" fill="none" stroke="#805e6b" stroke-width="2" stroke-linecap="round"/>
+<g stroke="#ad8e87" stroke-width="1.5" stroke-linecap="round"><path d="M704 127l-19-4m19 11l-19 4m127-11l19-4m-19 11l19 4"/></g>
+<rect x="681" y="166" width="154" height="83" rx="9" fill="#c2afdc" stroke="#a080c9" stroke-width="2"/><rect x="688" y="173" width="140" height="68" rx="5" fill="#faf5ff"/><g stroke="#a080c9" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="code" d="M742 194l-12 12 12 12m32-24l12 12-12 12m-10-30l-12 35"/></g><ellipse class="paw-left" cx="696" cy="239" rx="14" ry="8" fill="#efd8c6"/><ellipse class="paw-right" cx="820" cy="239" rx="14" ry="8" fill="#efd8c6"/><rect x="670" y="249" width="176" height="7" rx="3.5" fill="#b39bcf"/>
+<text x="758" y="281" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#765b99" text-anchor="middle" letter-spacing="2">powered by curiosity</text>
+<g class="cycle-dark" opacity="0">
+<defs><linearGradient id="cycle-dark-bg" x2="1" y2="1"><stop stop-color="#211c30"/><stop offset="1" stop-color="#343047"/></linearGradient><pattern id="cycle-dark-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c6a9ed" opacity=".13"/></pattern></defs>
+<rect x="1" y="1" width="958" height="298" rx="26" fill="url(#cycle-dark-bg)" stroke="#837197"/><rect x="2" y="2" width="956" height="296" rx="25" fill="url(#cycle-dark-dots)"/>
+<g font-family="ui-monospace,Consolas,monospace"><text x="54" y="59" font-size="15" fill="#e2bbd4" letter-spacing="3">✦  COZY CODING CLUB</text><text x="51" y="121" font-size="52" font-weight="bold" fill="#f5ecff">hey, i'm vsf16.</text><text x="55" y="160" font-size="21" fill="#d2c2e9">Building things with AI &amp; a little curiosity.</text><text x="55" y="191" font-size="18" fill="#b9b1c9">Automation · Software · Intelligent systems</text><rect x="54" y="221" width="303" height="38" rx="19" fill="#453954" stroke="#76648d"/><circle cx="73" cy="240" r="5" fill="#a8d7be"/><text x="89" y="245" font-size="15" fill="#e7d8f8">eat. sleep. code. repeat.</text></g>
+<circle cx="759" cy="139" r="111" fill="#c6a9ed" opacity=".10"/>
+<g class="sparkles" stroke="#c6a9ed" stroke-width="2.4" stroke-linecap="round"><path d="M624 58v16m-8-8h16M879 95v20m-10-10h20M855 41v12m-6-6h12M646 185v12m-6-6h12" opacity=".9"/></g><g fill="#f3c7d7"><circle cx="687" cy="38" r="3"/><circle cx="895" cy="175" r="3"/><circle cx="607" cy="140" r="2"/></g>
+<path class="tail" d="M819 205Q874 193 860 157Q856 144 843 152Q838 157 843 165Q852 184 815 183" fill="none" stroke="#d8b7a9" stroke-width="16" stroke-linecap="round"/>
+<ellipse cx="757" cy="185" rx="65" ry="55" fill="#e6cdbc" stroke="#b48e86" stroke-width="2"/>
+<path d="M700 116L696 54Q696 43 705 49L739 76Q758 71 776 76L810 48Q820 43 819 56L815 117" fill="#efd8c6" stroke="#b48e86" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M705 58L710 91L728 78Z M810 58L805 91L787 78Z" fill="#e7a5b1"/>
+<ellipse cx="758" cy="117" rx="66" ry="49" fill="#efd8c6"/>
+<path d="M747 78l6 12m6-13v13m12-11l-5 12" stroke="#d1ad9e" stroke-width="3" stroke-linecap="round"/>
+<g class="eyes"><ellipse cx="735" cy="115" rx="6" ry="9" fill="#352939"/><ellipse cx="782" cy="115" rx="6" ry="9" fill="#352939"/><circle cx="737" cy="112" r="2" fill="#fff"/><circle cx="784" cy="112" r="2" fill="#fff"/></g>
+<ellipse cx="720" cy="132" rx="12" ry="6" fill="#eeb0b9"/><ellipse cx="796" cy="132" rx="12" ry="6" fill="#eeb0b9"/><path d="M751 129Q758 125 765 129L758 135Z" fill="#b6788d"/><path d="M758 135Q751 145 744 137M758 135Q765 145 772 137" fill="none" stroke="#805e6b" stroke-width="2" stroke-linecap="round"/>
+<g stroke="#ad8e87" stroke-width="1.5" stroke-linecap="round"><path d="M704 127l-19-4m19 11l-19 4m127-11l19-4m-19 11l19 4"/></g>
+<rect x="681" y="166" width="154" height="83" rx="9" fill="#73618e" stroke="#c6a9ed" stroke-width="2"/><rect x="688" y="173" width="140" height="68" rx="5" fill="#282137"/><g stroke="#c6a9ed" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="code" d="M742 194l-12 12 12 12m32-24l12 12-12 12m-10-30l-12 35"/></g><ellipse class="paw-left" cx="696" cy="239" rx="14" ry="8" fill="#efd8c6"/><ellipse class="paw-right" cx="820" cy="239" rx="14" ry="8" fill="#efd8c6"/><rect x="670" y="249" width="176" height="7" rx="3.5" fill="#a08ab9"/>
+<text x="758" y="281" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#c9b4e5" text-anchor="middle" letter-spacing="2">powered by curiosity</text>
+</g>
+
+<!-- Every visible mark in the terminal scene is a literal printable ASCII glyph. The sole rectangle is the black canvas. -->
+<g class="full-terminal-phase" opacity="0" pointer-events="none">
+<rect x="1" y="1" width="958" height="298" rx="26" fill="#08090d"/>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" xml:space="preserve">
+<text x="219" y="80.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.;;</text>
+<text x="54" y="84.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;=%</text>
+<text x="219" y="84.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;%9</text>
+<text x="249" y="84.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:::</text>
+<text x="408" y="84.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+8579</text>
+<text x="435" y="84.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.::;</text>
+<text x="468" y="84.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.+;++:</text>
+<text x="54" y="88.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;@9</text>
+<text x="219" y="88.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.;+</text>
+<text x="249" y="88.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.7*</text>
+<text x="405" y="88.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:0@#;:</text>
+<text x="432" y="88.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">0@21*</text>
+<text x="465" y="88.6" font-size="4.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+#750#:</text>
+<text x="54" y="92.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:=7</text>
+<text x="66" y="92.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">..</text>
+<text x="93" y="92.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:.:</text>
+<text x="117" y="92.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.:</text>
+<text x="138" y="92.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.</text>
+<text x="213" y="92.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::.::</text>
+<text x="249" y="92.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:7=</text>
+<text x="273" y="92.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.</text>
+<text x="279" y="92.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::</text>
+<text x="291" y="92.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::</text>
+<text x="336" y="92.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:.</text>
+<text x="357" y="92.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:</text>
+<text x="375" y="92.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::..</text>
+<text x="402" y="92.6" font-size="4.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::%1:::</text>
+<text x="432" y="92.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;;:@9</text>
+<text x="462" y="92.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:9+.</text>
+<text x="480" y="92.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::</text>
+<text x="54" y="96.6" font-size="4.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+6@9435+</text>
+<text x="87" y="96.6" font-size="4.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.8998+%</text>
+<text x="114" y="96.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.#4:</text>
+<text x="135" y="96.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">*+;</text>
+<text x="213" y="96.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+5165</text>
+<text x="249" y="96.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:+#</text>
+<text x="270" y="96.6" font-size="4.9" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:0#@+==08+</text>
+<text x="333" y="96.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:#5:</text>
+<text x="354" y="96.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+#+</text>
+<text x="369" y="96.6" font-size="4.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;%*#0%0</text>
+<text x="399" y="96.6" font-size="4.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">5%285#81</text>
+<text x="438" y="96.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:#9</text>
+<text x="462" y="96.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">*0:.::</text>
+<text x="54" y="100.6" font-size="4.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+3@+.3@5</text>
+<text x="84" y="100.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.37;..655</text>
+<text x="117" y="100.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">34+</text>
+<text x="132" y="100.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:76</text>
+<text x="213" y="100.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:+=67</text>
+<text x="270" y="100.6" font-size="4.9" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:6*:8*:;72</text>
+<text x="336" y="100.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">930</text>
+<text x="351" y="100.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:59</text>
+<text x="366" y="100.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.07+</text>
+<text x="381" y="100.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::+</text>
+<text x="399" y="100.6" font-size="4.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:;:70:::</text>
+<text x="438" y="100.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:95</text>
+<text x="459" y="100.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.72#6%%2.</text>
+<text x="54" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+6#</text>
+<text x="69" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;82</text>
+<text x="84" y="104.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">4#0;;+:=0</text>
+<text x="117" y="104.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.=%:</text>
+<text x="132" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">*4:</text>
+<text x="219" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;32</text>
+<text x="270" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:@1</text>
+<text x="282" y="104.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">5%.:1+</text>
+<text x="336" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.9%</text>
+<text x="351" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">66+</text>
+<text x="369" y="104.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">1@0+.</text>
+<text x="405" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:++</text>
+<text x="438" y="104.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:1#</text>
+<text x="459" y="104.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:59+::3=4</text>
+<text x="54" y="108.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:*6</text>
+<text x="69" y="108.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;8@</text>
+<text x="84" y="108.6" font-size="4.9" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">060#=3121.</text>
+<text x="120" y="108.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">263;81</text>
+<text x="219" y="108.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+*2</text>
+<text x="270" y="108.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:%=</text>
+<text x="282" y="108.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">70..23</text>
+<text x="339" y="108.6" font-size="4.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">74;.04.</text>
+<text x="369" y="108.6" font-size="4.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:*4058;</text>
+<text x="405" y="108.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;71</text>
+<text x="438" y="108.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;%0</text>
+<text x="459" y="108.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.@#+</text>
+<text x="477" y="108.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:05:</text>
+<text x="54" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;84</text>
+<text x="69" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+*@</text>
+<text x="84" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">538</text>
+<text x="120" y="112.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.4201+</text>
+<text x="156" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.;.</text>
+<text x="219" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;44</text>
+<text x="270" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:03</text>
+<text x="282" y="112.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">0@.:00</text>
+<text x="339" y="112.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;#0:01</text>
+<text x="378" y="112.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.+%0.</text>
+<text x="405" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:25</text>
+<text x="438" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+*+</text>
+<text x="462" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">84+</text>
+<text x="477" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:58</text>
+<text x="501" y="112.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+::</text>
+<text x="54" y="116.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;74</text>
+<text x="69" y="116.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;4%</text>
+<text x="84" y="116.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:=4#;:::0</text>
+<text x="123" y="116.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">2@+6</text>
+<text x="156" y="116.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">071</text>
+<text x="210" y="116.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::+@43;++</text>
+<text x="270" y="116.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:*@</text>
+<text x="282" y="116.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">3*..3*</text>
+<text x="342" y="116.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">52+5.</text>
+<text x="369" y="116.6" font-size="4.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">=:..;71:</text>
+<text x="405" y="116.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:+9</text>
+<text x="429" y="116.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.06047=4;</text>
+<text x="462" y="116.6" font-size="4.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+00::+@1</text>
+<text x="501" y="116.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">527</text>
+<text x="54" y="120.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:==</text>
+<text x="69" y="120.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+75</text>
+<text x="87" y="120.6" font-size="4.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.59+++@:</text>
+<text x="123" y="120.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.70+</text>
+<text x="156" y="120.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">355</text>
+<text x="210" y="120.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+8**93=++</text>
+<text x="270" y="120.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.+1</text>
+<text x="282" y="120.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">#9::55</text>
+<text x="342" y="120.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;26%</text>
+<text x="369" y="120.6" font-size="4.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">3++571:</text>
+<text x="405" y="120.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;60</text>
+<text x="429" y="120.6" font-size="4.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.*015#%**</text>
+<text x="465" y="120.6" font-size="4.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">;+6#25</text>
+<text x="501" y="120.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">++2</text>
+<text x="96" y="124.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">..</text>
+<text x="123" y="124.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+0*</text>
+<text x="153" y="124.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">:45.</text>
+<text x="375" y="124.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">.::</text>
+<text x="471" y="124.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">::</text>
+<text x="117" y="128.6" font-size="4.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">3089;</text>
+<text x="153" y="128.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7d2fa">+1:</text>
+<text x="63" y="222.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">.</text>
+<text x="66" y="222.6" font-size="4.9" textLength="279" lengthAdjust="spacingAndGlyphs" fill="#6b557f">:;+:++:;+:+;:;+;;+:;+;::;;;;;::::;:::;++:++:+:+;++;;++;+:;:+;+:;;++:+++;;::+;:+:+:;+;++++;++;</text>
+<text x="345" y="222.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">:</text>
+<text x="60" y="226.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">+</text>
+<text x="63" y="226.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">6</text>
+<text x="66" y="226.6" font-size="4.9" textLength="279" lengthAdjust="spacingAndGlyphs" fill="#30263e">8501033%4=4#7158+*695=80@56@52%05731%0%9=%102=9#180@#=#91303#00585=58*+6+573039+32=+%241=00#5</text>
+<text x="345" y="226.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">4</text>
+<text x="348" y="226.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">7</text>
+<text x="54" y="230.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">:</text>
+<text x="57" y="230.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">+</text>
+<text x="60" y="230.6" font-size="4.9" textLength="291" lengthAdjust="spacingAndGlyphs" fill="#30263e">%493451#0+*1=888%=*53*94@69**+=%61#8#447#5=%#=1%040@0+=2#7730%90948900@=8@@715#67=1402@16%52%0@+=</text>
+<text x="351" y="230.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">+</text>
+<text x="354" y="230.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">:</text>
+<text x="54" y="234.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">@</text>
+<text x="57" y="234.6" font-size="4.9" textLength="297" lengthAdjust="spacingAndGlyphs" fill="#30263e">11+4%320%1**=61+=9324+%1#5=4925573700%02=5#137980=530*047090448612*31%06706+768=3919=1*000%56523+5+</text>
+<text x="354" y="234.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">0</text>
+<text x="54" y="238.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">6</text>
+<text x="57" y="238.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#30263e">9=++</text>
+<text x="69" y="238.6" font-size="4.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#9de2b7">44</text>
+<text x="75" y="238.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#806173">6</text>
+<text x="78" y="238.6" font-size="4.9" textLength="276" lengthAdjust="spacingAndGlyphs" fill="#30263e">@#%50@@#40%2277#25%55+64774955941#8724810#71=%22502@267%089*9#39%#08*@01*430**60@00%0#@02412</text>
+<text x="354" y="238.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">6</text>
+<text x="51" y="242.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">:</text>
+<text x="54" y="242.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">=</text>
+<text x="57" y="242.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#30263e">69*</text>
+<text x="66" y="242.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">8</text>
+<text x="69" y="242.6" font-size="4.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#9de2b7">#5*</text>
+<text x="78" y="242.6" font-size="4.9" textLength="276" lengthAdjust="spacingAndGlyphs" fill="#30263e">=950*1==479917@0922+96+*%1*0389710##16=@2=16+02*8+==0++25##*=6@5609*085#6797#00*@1*316=@380%</text>
+<text x="354" y="242.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">5</text>
+<text x="357" y="242.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">.</text>
+<text x="54" y="246.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">9</text>
+<text x="57" y="246.6" font-size="4.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#30263e">#58%</text>
+<text x="69" y="246.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">#</text>
+<text x="72" y="246.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">6</text>
+<text x="75" y="246.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">6</text>
+<text x="78" y="246.6" font-size="4.9" textLength="276" lengthAdjust="spacingAndGlyphs" fill="#30263e">7++++%994@0574079=45=1270#2=0@9*545091683812281*+80889004202@338@208330993@941@001*0#58=8569</text>
+<text x="354" y="246.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">0</text>
+<text x="54" y="250.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">;</text>
+<text x="57" y="250.6" font-size="4.9" textLength="297" lengthAdjust="spacingAndGlyphs" fill="#30263e">30100%#19955@9*#329810#*9680294#66294#5%27=92987@=6%8+#@578%@*568@**0*#+=177#11+0=2+@*8@0+76@0**743</text>
+<text x="354" y="250.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">:</text>
+<text x="57" y="254.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">;</text>
+<text x="60" y="254.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">*</text>
+<text x="63" y="254.6" font-size="4.9" textLength="285" lengthAdjust="spacingAndGlyphs" fill="#30263e">4*=146#09704=05=8%+%%223@4=37*%@54+97*%%4##41@1@560%*909#4@5*138913=3=0@*#1797+280062@#%4@075*6</text>
+<text x="348" y="254.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">#</text>
+<text x="351" y="254.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">+</text>
+<text x="60" y="258.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">:</text>
+<text x="63" y="258.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">+</text>
+<text x="66" y="258.6" font-size="4.9" textLength="279" lengthAdjust="spacingAndGlyphs" fill="#43364f">=#@86%=40009+07=6+2%8122=75=7347+7+5*00033061#=60%6@+#02501+8%44725=*@8#719@236=0%8328=+%=1+9</text>
+<text x="345" y="258.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">2</text>
+<text x="348" y="258.6" font-size="4.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">:</text>
+<text x="72" y="262.6" font-size="4.9" textLength="267" lengthAdjust="spacingAndGlyphs" fill="#a080c9">:::.:...:..:...:.....::.:::.:.:...:.:::::::::....::.:::..:..::.:.....:...:..::.::.:..:::.</text>
+<text x="684" y="37.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">;;</text>
+<text x="684" y="42.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">;:</text>
+<text x="852" y="42.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">::</text>
+<text x="696" y="47.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b99789">::+</text>
+<text x="807" y="47.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#b99789">:+++</text>
+<text x="846" y="47.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.:+++.</text>
+<text x="693" y="52.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">:</text>
+<text x="696" y="52.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">2</text>
+<text x="699" y="52.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">8</text>
+<text x="702" y="52.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">*</text>
+<text x="705" y="52.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">*;</text>
+<text x="711" y="52.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="801" y="52.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">.:</text>
+<text x="807" y="52.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">5</text>
+<text x="810" y="52.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">4@</text>
+<text x="816" y="52.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">0</text>
+<text x="819" y="52.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">;</text>
+<text x="852" y="52.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:;</text>
+<text x="693" y="57.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">:</text>
+<text x="696" y="57.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">*</text>
+<text x="699" y="57.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">#7@</text>
+<text x="708" y="57.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">6</text>
+<text x="711" y="57.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">%+</text>
+<text x="717" y="57.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="795" y="57.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">:5</text>
+<text x="801" y="57.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">0</text>
+<text x="804" y="57.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">**71</text>
+<text x="816" y="57.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">9</text>
+<text x="819" y="57.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">;</text>
+<text x="621" y="62.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">::</text>
+<text x="693" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">;</text>
+<text x="696" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">0</text>
+<text x="699" y="62.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">0+</text>
+<text x="705" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">+</text>
+<text x="708" y="62.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">+25</text>
+<text x="717" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">*</text>
+<text x="720" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">+</text>
+<text x="723" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">.</text>
+<text x="789" y="62.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">.#</text>
+<text x="795" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">7</text>
+<text x="798" y="62.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">3+7</text>
+<text x="807" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">0</text>
+<text x="810" y="62.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">41</text>
+<text x="816" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">*</text>
+<text x="819" y="62.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">;</text>
+<text x="615" y="67.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">++::;:</text>
+<text x="693" y="67.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">:</text>
+<text x="696" y="67.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">8</text>
+<text x="699" y="67.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">17</text>
+<text x="705" y="67.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">0%5</text>
+<text x="714" y="67.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">%%2</text>
+<text x="723" y="67.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">+</text>
+<text x="726" y="67.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">+.</text>
+<text x="783" y="67.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">.2</text>
+<text x="789" y="67.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">1</text>
+<text x="792" y="67.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">=2+</text>
+<text x="801" y="67.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">49+</text>
+<text x="810" y="67.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">97</text>
+<text x="816" y="67.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">8</text>
+<text x="819" y="67.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">.</text>
+<text x="621" y="72.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:;</text>
+<text x="693" y="72.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="696" y="72.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">7</text>
+<text x="699" y="72.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">%=0</text>
+<text x="708" y="72.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">%++#</text>
+<text x="720" y="72.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">986</text>
+<text x="729" y="72.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">41</text>
+<text x="735" y="72.5" font-size="5.9" textLength="45" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">:18122@68452#++</text>
+<text x="780" y="72.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">*=</text>
+<text x="786" y="72.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">%18</text>
+<text x="795" y="72.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">3@8+</text>
+<text x="807" y="72.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">6%8</text>
+<text x="816" y="72.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">0:</text>
+<text x="621" y="77.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">..</text>
+<text x="696" y="77.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">#</text>
+<text x="699" y="77.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">+68</text>
+<text x="708" y="77.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">@%#6#</text>
+<text x="723" y="77.5" font-size="5.9" textLength="69" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">7569+56+5+310#%52%4#1#*</text>
+<text x="792" y="77.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">0435=</text>
+<text x="807" y="77.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">++%</text>
+<text x="816" y="77.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">9</text>
+<text x="696" y="82.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">2</text>
+<text x="699" y="82.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">=+0</text>
+<text x="708" y="82.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">04</text>
+<text x="714" y="82.5" font-size="5.9" textLength="33" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">#=1@0=5*0*7</text>
+<text x="747" y="82.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">7</text>
+<text x="750" y="82.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">73</text>
+<text x="756" y="82.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">2+</text>
+<text x="762" y="82.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">8*</text>
+<text x="768" y="82.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">2</text>
+<text x="771" y="82.5" font-size="5.9" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">@0012=0306</text>
+<text x="801" y="82.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">83</text>
+<text x="807" y="82.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">#31</text>
+<text x="816" y="82.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">5</text>
+<text x="696" y="87.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">3</text>
+<text x="699" y="87.5" font-size="5.9" textLength="51" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">+137++30+#0@+4026</text>
+<text x="750" y="87.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">9</text>
+<text x="753" y="87.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">3</text>
+<text x="756" y="87.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">90</text>
+<text x="762" y="87.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">0</text>
+<text x="765" y="87.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">1%</text>
+<text x="771" y="87.5" font-size="5.9" textLength="45" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">2838*0++466++*4</text>
+<text x="816" y="87.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">2</text>
+<text x="696" y="92.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">+</text>
+<text x="699" y="92.5" font-size="5.9" textLength="51" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">7@9+6228=668*6+18</text>
+<text x="750" y="92.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">8</text>
+<text x="753" y="92.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">9=#0</text>
+<text x="765" y="92.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">9</text>
+<text x="768" y="92.5" font-size="5.9" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">8%*67047=3%807%2</text>
+<text x="816" y="92.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">1</text>
+<text x="696" y="97.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">:</text>
+<text x="699" y="97.5" font-size="5.9" textLength="117" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">#2*2%06285207@+5106@0769*+44766++040088</text>
+<text x="816" y="97.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">4</text>
+<text x="876" y="97.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:.</text>
+<text x="693" y="102.5" font-size="5.9" textLength="129" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">:6005=#36=9+*@6+*744210=92*+04@011*270%+40+</text>
+<text x="876" y="102.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:+</text>
+<text x="693" y="107.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">309@#61#6703#</text>
+<text x="732" y="107.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">8+</text>
+<text x="738" y="107.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">*40*@@+180%+*</text>
+<text x="777" y="107.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">7</text>
+<text x="780" y="107.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">8</text>
+<text x="783" y="107.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">%</text>
+<text x="786" y="107.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">101=@%@@+2+0.</text>
+<text x="867" y="107.5" font-size="5.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:++::++:</text>
+<text x="690" y="112.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">.774=%22021%3</text>
+<text x="729" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">1</text>
+<text x="732" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#161321">.</text>
+<text x="735" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">6</text>
+<text x="738" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#806173">%</text>
+<text x="741" y="112.5" font-size="5.9" textLength="33" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">017@3*@+5#0</text>
+<text x="774" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">6</text>
+<text x="777" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#241d31">:</text>
+<text x="780" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">8</text>
+<text x="783" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">=</text>
+<text x="786" y="112.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">=</text>
+<text x="789" y="112.5" font-size="5.9" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">627597===+2+</text>
+<text x="876" y="112.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">;:</text>
+<text x="690" y="117.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">+64#3*5143569</text>
+<text x="729" y="117.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#161321">.:</text>
+<text x="735" y="117.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">1</text>
+<text x="738" y="117.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#241d31">.</text>
+<text x="741" y="117.5" font-size="5.9" textLength="33" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">92*887%0559</text>
+<text x="774" y="117.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">*</text>
+<text x="777" y="117.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#161321">..</text>
+<text x="783" y="117.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">9</text>
+<text x="786" y="117.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#806173">%</text>
+<text x="789" y="117.5" font-size="5.9" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">69803=%7469#</text>
+<text x="876" y="117.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">..</text>
+<text x="684" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">.</text>
+<text x="687" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="690" y="122.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">;=22#97+=8137</text>
+<text x="729" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#806173">%</text>
+<text x="732" y="122.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#161321">.:</text>
+<text x="738" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#806173">8</text>
+<text x="741" y="122.5" font-size="5.9" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">*=370328@36%</text>
+<text x="777" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">*</text>
+<text x="780" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#161321">:</text>
+<text x="783" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#241d31">.</text>
+<text x="786" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">3</text>
+<text x="789" y="122.5" font-size="5.9" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">79*0=8*6*@90</text>
+<text x="828" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">.</text>
+<text x="831" y="122.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:</text>
+<text x="684" y="127.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b99789">:;:</text>
+<text x="693" y="127.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">=@2@</text>
+<text x="705" y="127.5" font-size="5.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">#984@5+0%</text>
+<text x="732" y="127.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">@=</text>
+<text x="738" y="127.5" font-size="5.9" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">66+74+00+37456</text>
+<text x="780" y="127.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">9</text>
+<text x="783" y="127.5" font-size="5.9" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">4870%+57%9</text>
+<text x="813" y="127.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">15++</text>
+<text x="825" y="127.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">;.</text>
+<text x="831" y="127.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="693" y="132.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">+27%@</text>
+<text x="708" y="132.5" font-size="5.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">8761=1*9</text>
+<text x="732" y="132.5" font-size="5.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">9646%23</text>
+<text x="753" y="132.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b99789">046</text>
+<text x="762" y="132.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">1</text>
+<text x="765" y="132.5" font-size="5.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">804+@#6</text>
+<text x="786" y="132.5" font-size="5.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">=+52=75</text>
+<text x="807" y="132.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">=9=#5</text>
+<text x="684" y="137.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#b99789">:++:</text>
+<text x="696" y="137.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">007</text>
+<text x="705" y="137.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">8+</text>
+<text x="711" y="137.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">#3006+</text>
+<text x="729" y="137.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">=4700</text>
+<text x="744" y="137.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">#</text>
+<text x="747" y="137.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">32@</text>
+<text x="756" y="137.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">0</text>
+<text x="759" y="137.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">6</text>
+<text x="762" y="137.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">916</text>
+<text x="771" y="137.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">%</text>
+<text x="774" y="137.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">1*8%6</text>
+<text x="789" y="137.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#e7a5b1">=#595</text>
+<text x="804" y="137.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">=70</text>
+<text x="813" y="137.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">99</text>
+<text x="819" y="137.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#b99789">+++.</text>
+<text x="831" y="137.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:</text>
+<text x="603" y="142.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">.3</text>
+<text x="684" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">:</text>
+<text x="687" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="696" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:</text>
+<text x="699" y="142.5" font-size="5.9" textLength="45" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">09138*0862=@7*6</text>
+<text x="744" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">5</text>
+<text x="747" y="142.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">71</text>
+<text x="753" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">8</text>
+<text x="756" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">#</text>
+<text x="759" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">*</text>
+<text x="762" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">#</text>
+<text x="765" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">3</text>
+<text x="768" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">+</text>
+<text x="771" y="142.5" font-size="5.9" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">1*26521+73783=3:</text>
+<text x="828" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">:</text>
+<text x="831" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:</text>
+<text x="843" y="142.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">:+:;+</text>
+<text x="858" y="142.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:</text>
+<text x="702" y="147.5" font-size="5.9" textLength="111" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">;45797%2302+#*#+02%9+@6#5+935@2@=8#6;</text>
+<text x="813" y="147.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="834" y="147.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="837" y="147.5" font-size="5.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">+=@#@039:</text>
+<text x="702" y="152.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">.3</text>
+<text x="708" y="152.5" font-size="5.9" textLength="99" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">24+518+84*=%@7*08847617%+89@0+++0</text>
+<text x="807" y="152.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">#</text>
+<text x="810" y="152.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:</text>
+<text x="831" y="152.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="834" y="152.5" font-size="5.9" textLength="33" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">=21608%+400</text>
+<text x="699" y="157.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">;</text>
+<text x="702" y="157.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">+</text>
+<text x="705" y="157.5" font-size="5.9" textLength="102" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">05+3*034+#+*4128+32238*907=8==8*+2</text>
+<text x="807" y="157.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">*</text>
+<text x="810" y="157.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">#:</text>
+<text x="831" y="157.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">:695*+%#50+5;</text>
+<text x="696" y="162.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">;</text>
+<text x="699" y="162.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">=</text>
+<text x="702" y="162.5" font-size="5.9" textLength="111" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">%=555*53=#7+577957@14%7#4@7%354467@19</text>
+<text x="813" y="162.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b99789">7:</text>
+<text x="831" y="162.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">:*9*+@:=2%00@</text>
+<text x="681" y="167.5" font-size="5.9" textLength="153" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.::7=2=5++55+9640=870%%%*%332@#+=@31#%8@%111*2250;:</text>
+<text x="834" y="167.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">+0%156+9%09+.</text>
+<text x="678" y="172.5" font-size="5.9" textLength="159" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.02660%42%*662216#=#=813#94+#0=%04%=*674*8#7#*75#4*0:</text>
+<text x="837" y="172.5" font-size="5.9" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">95@+1;23+*4:</text>
+<text x="894" y="172.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">:</text>
+<text x="678" y="177.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:6%</text>
+<text x="687" y="177.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">2</text>
+<text x="690" y="177.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">2</text>
+<text x="693" y="177.5" font-size="5.9" textLength="132" lengthAdjust="spacingAndGlyphs" fill="#241d31">:.:.:...:::.....:.::.:::...........:.:::..:.</text>
+<text x="825" y="177.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">0</text>
+<text x="828" y="177.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">68#</text>
+<text x="837" y="177.5" font-size="5.9" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">01579+%*878.</text>
+<text x="891" y="177.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">;9:</text>
+<text x="678" y="182.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">;53</text>
+<text x="687" y="182.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">9</text>
+<text x="690" y="182.5" font-size="5.9" textLength="138" lengthAdjust="spacingAndGlyphs" fill="#241d31">:.::.::.:...::::..:..::.::::..:::.....:::...::</text>
+<text x="828" y="182.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">468</text>
+<text x="837" y="182.5" font-size="5.9" textLength="33" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">++77#+@0390</text>
+<text x="645" y="187.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:</text>
+<text x="678" y="187.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">;15</text>
+<text x="687" y="187.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">7</text>
+<text x="690" y="187.5" font-size="5.9" textLength="72" lengthAdjust="spacingAndGlyphs" fill="#241d31">:.....:::...:......:::.:</text>
+<text x="762" y="187.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">%</text>
+<text x="765" y="187.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">1</text>
+<text x="768" y="187.5" font-size="5.9" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#241d31">...::.::..:...:::..:</text>
+<text x="828" y="187.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">606</text>
+<text x="837" y="187.5" font-size="5.9" textLength="33" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">992*+98951.</text>
+<text x="639" y="192.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">+;0+.</text>
+<text x="678" y="192.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:%4</text>
+<text x="687" y="192.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">0</text>
+<text x="690" y="192.5" font-size="5.9" textLength="51" lengthAdjust="spacingAndGlyphs" fill="#241d31">...:::......:...:</text>
+<text x="741" y="192.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">=</text>
+<text x="744" y="192.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#241d31">:....</text>
+<text x="759" y="192.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">9</text>
+<text x="762" y="192.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">#</text>
+<text x="765" y="192.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">8</text>
+<text x="768" y="192.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#241d31">:</text>
+<text x="771" y="192.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#30263e">*@</text>
+<text x="777" y="192.5" font-size="5.9" textLength="51" lengthAdjust="spacingAndGlyphs" fill="#241d31">.:...:.:..:.::::.</text>
+<text x="828" y="192.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">21*</text>
+<text x="837" y="192.5" font-size="5.9" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">%+=%**053:</text>
+<text x="645" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">+</text>
+<text x="678" y="197.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:1+</text>
+<text x="687" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">0</text>
+<text x="690" y="197.5" font-size="5.9" textLength="45" lengthAdjust="spacingAndGlyphs" fill="#241d31">:.::..::::.:...</text>
+<text x="735" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">0</text>
+<text x="738" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">@</text>
+<text x="741" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">%</text>
+<text x="744" y="197.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#241d31">..::.</text>
+<text x="759" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">2</text>
+<text x="762" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">7</text>
+<text x="765" y="197.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#241d31">..</text>
+<text x="771" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">*</text>
+<text x="774" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">0</text>
+<text x="777" y="197.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">*</text>
+<text x="780" y="197.5" font-size="5.9" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#241d31">:::..::....:::.:</text>
+<text x="828" y="197.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">%52</text>
+<text x="837" y="197.5" font-size="5.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">5*99@14;</text>
+<text x="678" y="202.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:43</text>
+<text x="687" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">=</text>
+<text x="690" y="202.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#241d31">::.:....:..:.</text>
+<text x="729" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">=</text>
+<text x="732" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">+</text>
+<text x="735" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">+</text>
+<text x="738" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">0</text>
+<text x="741" y="202.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#241d31">:.:.:</text>
+<text x="756" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">4</text>
+<text x="759" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">8</text>
+<text x="762" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">4</text>
+<text x="765" y="202.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#241d31">.::</text>
+<text x="774" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">4</text>
+<text x="777" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">*</text>
+<text x="780" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">3</text>
+<text x="783" y="202.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">#</text>
+<text x="786" y="202.5" font-size="5.9" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#241d31">.:....:::::::.</text>
+<text x="828" y="202.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">%8*</text>
+<text x="837" y="202.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">0*#79+</text>
+<text x="678" y="207.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:08</text>
+<text x="687" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">0</text>
+<text x="690" y="207.5" font-size="5.9" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#241d31">:::...::.:..</text>
+<text x="726" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">9</text>
+<text x="729" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">7</text>
+<text x="732" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">7</text>
+<text x="735" y="207.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#241d31">:::...</text>
+<text x="753" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">0</text>
+<text x="756" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">2</text>
+<text x="759" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">1</text>
+<text x="762" y="207.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#241d31">..:..:</text>
+<text x="780" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">0</text>
+<text x="783" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">@</text>
+<text x="786" y="207.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">%</text>
+<text x="789" y="207.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#241d31">:::::.:....::</text>
+<text x="828" y="207.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">448</text>
+<text x="837" y="207.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">%3::</text>
+<text x="678" y="212.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">+47</text>
+<text x="687" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">%</text>
+<text x="690" y="212.5" font-size="5.9" textLength="39" lengthAdjust="spacingAndGlyphs" fill="#241d31">:..::.::.::::</text>
+<text x="729" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">0</text>
+<text x="732" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">2</text>
+<text x="735" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">%</text>
+<text x="738" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">9</text>
+<text x="741" y="212.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#241d31">:..:</text>
+<text x="753" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">4</text>
+<text x="756" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">4</text>
+<text x="759" y="212.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#241d31">::.:..</text>
+<text x="777" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">7</text>
+<text x="780" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">4</text>
+<text x="783" y="212.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">#</text>
+<text x="786" y="212.5" font-size="5.9" textLength="42" lengthAdjust="spacingAndGlyphs" fill="#241d31">.:...:..::::.:</text>
+<text x="828" y="212.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">7++</text>
+<text x="678" y="217.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">;68</text>
+<text x="687" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">=</text>
+<text x="690" y="217.5" font-size="5.9" textLength="45" lengthAdjust="spacingAndGlyphs" fill="#241d31">..::..:...:.:..</text>
+<text x="735" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">9</text>
+<text x="738" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">9</text>
+<text x="741" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">2</text>
+<text x="744" y="217.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#241d31">..</text>
+<text x="750" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">4</text>
+<text x="753" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">%</text>
+<text x="756" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">2</text>
+<text x="759" y="217.5" font-size="5.9" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#241d31">::::</text>
+<text x="771" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">4</text>
+<text x="774" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#a080c9">@</text>
+<text x="777" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#9278b1">#</text>
+<text x="780" y="217.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">0</text>
+<text x="783" y="217.5" font-size="5.9" textLength="45" lengthAdjust="spacingAndGlyphs" fill="#241d31">..:::.:::.:.::.</text>
+<text x="828" y="217.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">+1%</text>
+<text x="678" y="222.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">;80</text>
+<text x="687" y="222.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">4</text>
+<text x="690" y="222.5" font-size="5.9" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#241d31">:..:.:...::.:.:.</text>
+<text x="738" y="222.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">+</text>
+<text x="741" y="222.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">0</text>
+<text x="744" y="222.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#241d31">::</text>
+<text x="750" y="222.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#9278b1">%5</text>
+<text x="756" y="222.5" font-size="5.9" textLength="15" lengthAdjust="spacingAndGlyphs" fill="#241d31">.:::.</text>
+<text x="771" y="222.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#43364f">#7</text>
+<text x="777" y="222.5" font-size="5.9" textLength="51" lengthAdjust="spacingAndGlyphs" fill="#241d31">:::..:..:..:.:...</text>
+<text x="828" y="222.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">92@</text>
+<text x="678" y="227.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">;%7</text>
+<text x="687" y="227.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">+</text>
+<text x="690" y="227.5" font-size="5.9" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#241d31">.::.:..:::....::::.:</text>
+<text x="750" y="227.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">+</text>
+<text x="753" y="227.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">4</text>
+<text x="756" y="227.5" font-size="5.9" textLength="72" lengthAdjust="spacingAndGlyphs" fill="#241d31">:.:...:.:....:...::::..:</text>
+<text x="828" y="227.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">*04</text>
+<text x="678" y="232.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:25</text>
+<text x="687" y="232.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#806173">1</text>
+<text x="690" y="232.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">8</text>
+<text x="693" y="232.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#806173">+0</text>
+<text x="699" y="232.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#6b557f">*</text>
+<text x="702" y="232.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">6</text>
+<text x="705" y="232.5" font-size="5.9" textLength="105" lengthAdjust="spacingAndGlyphs" fill="#241d31">:.:.::::...:..:.:::.:.::.::...:::::</text>
+<text x="810" y="232.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">@</text>
+<text x="813" y="232.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">5</text>
+<text x="816" y="232.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#806173">444</text>
+<text x="825" y="232.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">#</text>
+<text x="828" y="232.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">+91</text>
+<text x="678" y="237.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">:9</text>
+<text x="684" y="237.5" font-size="5.9" textLength="21" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">@148259</text>
+<text x="705" y="237.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#d8b7a9">0</text>
+<text x="708" y="237.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#43364f">0</text>
+<text x="711" y="237.5" font-size="5.9" textLength="93" lengthAdjust="spacingAndGlyphs" fill="#241d31">::.:.:::::::::::::.:..:..:::.::</text>
+<text x="804" y="237.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#30263e">#</text>
+<text x="807" y="237.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">#</text>
+<text x="810" y="237.5" font-size="5.9" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">2129%=*5</text>
+<text x="834" y="237.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">0</text>
+<text x="678" y="242.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.</text>
+<text x="681" y="242.5" font-size="5.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">%4#=9+0%7</text>
+<text x="708" y="242.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b99789">7</text>
+<text x="711" y="242.5" font-size="5.9" textLength="93" lengthAdjust="spacingAndGlyphs" fill="#6b557f">9%=@73@32*+070+*4235%1#66+02050</text>
+<text x="804" y="242.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#806173">6</text>
+<text x="807" y="242.5" font-size="5.9" textLength="27" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">=#1%#@=40</text>
+<text x="834" y="242.5" font-size="5.9" textLength="3" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">8</text>
+<text x="681" y="247.5" font-size="5.9" textLength="6" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">8@</text>
+<text x="687" y="247.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">76@8++</text>
+<text x="705" y="247.5" font-size="5.9" textLength="105" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">406298#=03#3%0=01@769563@+5770@0#+9</text>
+<text x="810" y="247.5" font-size="5.9" textLength="18" lengthAdjust="spacingAndGlyphs" fill="#f0d7c3">7+8%@%</text>
+<text x="828" y="247.5" font-size="5.9" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">5%:</text>
+<text x="669" y="252.5" font-size="5.9" textLength="177" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">+400@0072#%*0667=02#61706000801@6=%=4749=7892837*+@71#70%1;</text>
+<text x="669" y="257.5" font-size="5.9" textLength="177" lengthAdjust="spacingAndGlyphs" fill="#b8a0df">.+;;;++;+::++:+::::::+:;++;++;:+++++;:+::++::++:++::;+:;;;+</text>
+<text x="54" y="59" font-size="15" fill="#f2b8d5" letter-spacing="3">*  COZY CODING CLUB</text>
+<text x="55" y="160" font-size="21" fill="#ddd3ec">Building things with AI &amp; a little curiosity.</text>
+<text x="55" y="191" font-size="18" fill="#b9b1ce">Automation . Software . Intelligent systems</text>
+<text x="89" y="245" font-size="15" fill="#ddd0ed">eat. sleep. code. repeat.</text>
+<text x="758" y="281" font-size="12" fill="#bda7df" text-anchor="middle" letter-spacing="2">powered by curiosity</text>
+</g>
+</g>
+</svg>
