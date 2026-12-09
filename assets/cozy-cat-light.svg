@@ -14,6 +14,15 @@
 .code{animation:code-glow 2.4s ease-in-out infinite}
 .sparkles{animation:twinkle 3s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.eyes,.paw-left,.paw-right,.tail,.code,.sparkles{animation:none!important}}
+
+/* Terminal X-ray: slow crossfade, no strobing. */
+@keyframes xray-phase{0%,26%,100%{opacity:0}40%,68%{opacity:1}84%{opacity:0}}
+@keyframes xray-scan{0%,26%{transform:translateY(-15px);opacity:0}35%{opacity:.85}66%{opacity:.85}77%,100%{transform:translateY(255px);opacity:0}}
+@keyframes xray-cursor{0%,100%{opacity:1}50%{opacity:.35}}
+.xray-phase{animation:xray-phase 9s ease-in-out infinite}
+.xray-scan{animation:xray-scan 9s linear infinite}
+.xray-cursor{animation:xray-cursor 1.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.xray-phase{animation:none!important;opacity:0!important}.xray-scan,.xray-cursor{animation:none!important}}
 </style><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff9fd"/><stop offset="1" stop-color="#eee8fa"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a080c9" opacity=".13"/></pattern></defs>
 <rect x="1" y="1" width="958" height="298" rx="26" fill="url(#bg)" stroke="#d8c9ea"/><rect x="2" y="2" width="956" height="296" rx="25" fill="url(#dots)"/>
 <g font-family="ui-monospace,Consolas,monospace"><text x="54" y="59" font-size="15" fill="#965575" letter-spacing="3">✦  COZY CODING CLUB</text><text x="51" y="121" font-size="52" font-weight="bold" fill="#4d395f">hey, i'm vsf16.</text><text x="55" y="160" font-size="21" fill="#645477">Building things with AI &amp; a little curiosity.</text><text x="55" y="191" font-size="18" fill="#6c607a">Automation · Software · Intelligent systems</text><rect x="54" y="221" width="303" height="38" rx="19" fill="#e9ddf6" stroke="#cbb7e3"/><circle cx="73" cy="240" r="5" fill="#438469"/><text x="89" y="245" font-size="15" fill="#59446e">eat. sleep. code. repeat.</text></g>
@@ -30,4 +39,63 @@
 <g stroke="#ad8e87" stroke-width="1.5" stroke-linecap="round"><path d="M704 127l-19-4m19 11l-19 4m127-11l19-4m-19 11l19 4"/></g>
 <rect x="681" y="166" width="154" height="83" rx="9" fill="#c2afdc" stroke="#a080c9" stroke-width="2"/><rect x="688" y="173" width="140" height="68" rx="5" fill="#faf5ff"/><g stroke="#a080c9" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="code" d="M742 194l-12 12 12 12m32-24l12 12-12 12m-10-30l-12 35"/></g><ellipse class="paw-left" cx="696" cy="239" rx="14" ry="8" fill="#efd8c6"/><ellipse class="paw-right" cx="820" cy="239" rx="14" ry="8" fill="#efd8c6"/><rect x="670" y="249" width="176" height="7" rx="3.5" fill="#b39bcf"/>
 <text x="758" y="281" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#765b99" text-anchor="middle" letter-spacing="2">powered by curiosity</text>
+
+<!-- Original cozy illustration remains intact above this optional animated layer. -->
+<defs>
+  <linearGradient id="xr-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081c20"/><stop offset="1" stop-color="#06100f"/></linearGradient>
+  <pattern id="xr-grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#56e8b3" stroke-width=".65" opacity=".17"/></pattern>
+  <pattern id="xr-mesh" width="16" height="12" patternUnits="userSpaceOnUse"><path d="M0 0H16M0 0V12M0 0L16 12" fill="none" stroke="#50eac1" stroke-width=".75" opacity=".62"/></pattern>
+  <clipPath id="xr-panel"><rect x="603" y="12" width="343" height="276" rx="20"/></clipPath>
+  <clipPath id="xr-head"><ellipse cx="758" cy="117" rx="66" ry="49"/><path d="M700 116L696 54Q696 43 705 49L739 76Q758 71 776 76L810 48Q820 43 819 56L815 117Z"/></clipPath>
+  <linearGradient id="xr-scan-gradient" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#84ffdc" stop-opacity="0"/><stop offset=".83" stop-color="#84ffdc" stop-opacity=".16"/><stop offset="1" stop-color="#84ffdc" stop-opacity=".72"/></linearGradient>
+</defs>
+<g class="xray-phase" opacity="0" clip-path="url(#xr-panel)" pointer-events="none">
+  <rect x="603" y="12" width="343" height="276" rx="20" fill="url(#xr-bg)" stroke="#328c74" stroke-width="1.5"/>
+  <rect x="604" y="13" width="341" height="274" rx="19" fill="url(#xr-grid)"/>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="9" fill="#6bcfb0">
+    <text x="620" y="34" letter-spacing="1.2">TERMINAL // XRAY</text>
+    <text x="930" y="34" text-anchor="end" fill="#85f8ca">● ACTIVE</text>
+    <text x="620" y="61" opacity=".55">01 &gt; init</text><text x="620" y="76" opacity=".45">02 &gt; mesh</text>
+    <text x="620" y="91" opacity=".4">03 &gt; render</text>
+    <text x="930" y="113" text-anchor="end" opacity=".5">X 0.42</text>
+    <text x="930" y="127" text-anchor="end" opacity=".5">Y 0.68</text>
+    <text x="930" y="141" text-anchor="end" opacity=".5">Z 1.00</text>
+    <text x="620" y="272" fill="#93fbd0">$ cat --wireframe</text><rect class="xray-cursor" x="721" y="264" width="5" height="10" fill="#93fbd0"/>
+    <text x="930" y="272" text-anchor="end" opacity=".65">COZY_OS</text>
+  </g>
+  <g fill="none" stroke="#286e5c" stroke-width=".8" opacity=".7">
+    <ellipse cx="758" cy="150" rx="132" ry="104"/><ellipse cx="758" cy="150" rx="112" ry="85"/>
+    <path d="M619 150H897M758 39V258M630 208H886" stroke-dasharray="3 5"/>
+  </g>
+  <g stroke="#65f5c5" stroke-linejoin="round" stroke-linecap="round">
+    <path class="tail" d="M819 205Q874 193 860 157Q856 144 843 152Q838 157 843 165Q852 184 815 183" fill="none" stroke="#2d8e74" stroke-width="16"/>
+    <path d="M819 205Q874 193 860 157Q856 144 843 152Q838 157 843 165Q852 184 815 183" fill="none" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <ellipse cx="757" cy="185" rx="65" ry="55" fill="#10312d" stroke-width="1.5"/>
+    <ellipse cx="757" cy="185" rx="65" ry="55" fill="url(#xr-mesh)" stroke-width="1"/>
+    <path d="M700 116L696 54Q696 43 705 49L739 76Q758 71 776 76L810 48Q820 43 819 56L815 117Z" fill="#10312d" stroke-width="1.6"/>
+    <ellipse cx="758" cy="117" rx="66" ry="49" fill="#10312d" stroke-width="1.6"/>
+    <g clip-path="url(#xr-head)">
+      <rect x="685" y="42" width="150" height="130" fill="url(#xr-mesh)" stroke="none"/>
+      <g fill="none" stroke-width=".85" opacity=".86">
+        <ellipse cx="758" cy="117" rx="49" ry="49"/><ellipse cx="758" cy="117" rx="27" ry="49"/>
+        <ellipse cx="758" cy="117" rx="66" ry="30"/><ellipse cx="758" cy="117" rx="66" ry="12"/>
+        <path d="M758 67V167M692 117H824"/>
+      </g>
+    </g>
+    <path d="M705 58L710 91L728 78Z M810 58L805 91L787 78Z" fill="#0c2824" stroke-width="1"/>
+    <g class="eyes" fill="#c6ffeb" stroke="#a1ffd8"><ellipse cx="735" cy="115" rx="6" ry="9"/><ellipse cx="782" cy="115" rx="6" ry="9"/></g>
+    <path d="M751 129Q758 125 765 129L758 135Z" fill="#a5ffdb" stroke="none"/>
+    <path d="M758 135Q751 145 744 137M758 135Q765 145 772 137M704 127l-19-4m19 11l-19 4m127-11l19-4m-19 11l19 4" fill="none" stroke-width="1.5"/>
+    <rect x="681" y="166" width="154" height="83" rx="9" fill="#0d312b" stroke-width="2"/>
+    <rect x="688" y="173" width="140" height="68" rx="5" fill="#071b18" stroke="#368d75" stroke-width="1"/>
+    <path d="M742 194l-12 12 12 12m32-24l12 12-12 12m-10-30l-12 35" fill="none" stroke="#a7ffdd" stroke-width="3"/>
+    <ellipse class="paw-left" cx="696" cy="239" rx="14" ry="8" fill="#174438" stroke-width="1.4"/>
+    <ellipse class="paw-right" cx="820" cy="239" rx="14" ry="8" fill="#174438" stroke-width="1.4"/>
+    <rect x="670" y="249" width="176" height="7" rx="3.5" fill="#225f4e" stroke-width="1"/>
+  </g>
+  <g class="xray-scan" opacity="0">
+    <rect x="604" y="18" width="341" height="21" fill="url(#xr-scan-gradient)"/>
+    <path d="M605 39H944" stroke="#bdffe8" stroke-width="1.4"/>
+  </g>
+</g>
 </svg>
