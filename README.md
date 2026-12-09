@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cozy-cat.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cozy-cat-light.svg">
-  <img src="./assets/cozy-cat.svg" width="100%" alt="An animated cozy coding cat welcomes you to vsf16's GitHub profile" />
-</picture>
+<img src="./assets/cozy-cat-cycle-v5.svg" width="100%" alt="Cozy coding cat animated through light, full ASCII terminal, dark, and ASCII terminal modes" />
 
 <br />
 
