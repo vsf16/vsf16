@@ -32,7 +32,26 @@ A snapshot of my ChatGPT / Codex profile statistics, recorded on **December 8, 2
 
 <sub>Source: personal OpenAI profile screenshot. Manually recorded, rounded figures; not a live feed or a GitHub-verified achievement.</sub>
 
+## 🐈 GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/public-stats-dark.svg">
+  <img src="./assets/public-stats-light.svg" alt="Public GitHub activity over twelve weeks, with a strolling cat" width="100%">
+</picture>
+
+<sub>Public repositories only; authored commits on default branches, not the full GitHub contribution graph. Automated maintenance commits are not intended to count.</sub>
+
+## 🏅 Personal milestones
+
+| 🐾 Token explorer | 🌙 Long-haul coder | ✨ Daily record |
+| :---: | :---: | :---: |
+| 6.8B lifetime tokens | 92-hour task | 312.5M tokens in one day |
+
+<sub>Personal milestones based on the dated OpenAI profile snapshot above; not official GitHub awards.</sub>
+
 ## 🧶 My toolbox
+
+<img src="./assets/toolbox.svg" width="100%" alt="Python, JavaScript, TypeScript, FastAPI, React, Linux, Git and Codex" />
 
 | Area | Technologies |
 | --- | --- |
